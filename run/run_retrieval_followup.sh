@@ -5,7 +5,7 @@ EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_afflora.yaml}"
 LOG_DIR="$EXP_ROOT/logs/retrieval_followup_$(date +%Y%m%d_%H%M%S)"
-mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs_retrieval" "$EXP_ROOT/docs"
+mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
 
 log() {
   echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*"
@@ -43,10 +43,10 @@ run_variant() {
   local tag="$1"
   local variant="$2"
   local extra_args="${3:-}"
-  local out_dir="$EXP_ROOT/outputs_retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   log "start tag=$tag variant=$variant out=$out_dir args=$extra_args"
   # shellcheck disable=SC2086
-  "$PY" "$EXP_ROOT/scripts/train_embedding_retrieval.py" \
+  "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant "$variant" \
     --output-dir "$out_dir" \
@@ -65,5 +65,5 @@ run_variant emb_lora_r1 emb_lora " --lora-rank 1 --lora-alpha 2"
 # 3) Full fine-tuning. Use a smaller LR and fp32 parameters for stable updates on the small SciFact set.
 run_variant full_finetune full_finetune " --learning-rate 0.00002 --torch-dtype fp32"
 
-"$PY" "$EXP_ROOT/scripts/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
+"$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
 log "retrieval follow-up finished"

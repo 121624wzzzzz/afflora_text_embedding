@@ -26,8 +26,8 @@ def metric_value(metrics: dict) -> float:
 
 def main() -> None:
     rows = []
-    metrics_paths = list((ROOT / "outputs").glob("*/metrics.json"))
-    metrics_paths.extend((ROOT / "outputs_retrieval").glob("*/metrics.json"))
+    metrics_paths = list((ROOT / "outputs/sts").glob("*/metrics.json"))
+    metrics_paths.extend((ROOT / "outputs/retrieval").glob("*/metrics.json"))
     for metrics_path in sorted(metrics_paths):
         out_dir = metrics_path.parent
         args = load_json(out_dir / "run_args.json")
@@ -38,7 +38,7 @@ def main() -> None:
                 "run": out_dir.name,
                 "variant": args["variant"],
                 "metric": metric_value(metrics),
-                "task": "retrieval" if out_dir.parent.name == "outputs_retrieval" else "sts",
+                "task": "retrieval" if out_dir.parent.name == "retrieval" else "sts",
                 "trainable": summary["trainable"],
                 "pct": summary["pct"],
                 "output_dir": str(out_dir),

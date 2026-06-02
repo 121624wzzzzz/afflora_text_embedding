@@ -367,7 +367,7 @@ def main() -> None:
     cfg = load_config(args.config)
     set_seed(int(cfg["run"]["seed"]))
     run_id = time.strftime("%Y%m%d_%H%M%S")
-    output_dir = Path(args.output_dir or ROOT / "outputs" / f"{run_id}_{args.variant}")
+    output_dir = Path(args.output_dir or ROOT / "outputs/sts" / f"{run_id}_{args.variant}")
     if args.max_train_samples is not None:
         cfg["train"]["max_train_samples"] = args.max_train_samples
     if args.max_eval_samples is not None:

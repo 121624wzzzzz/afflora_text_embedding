@@ -7,7 +7,7 @@ CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_afflora_input_0p6b.yaml}"
 GPU_LIST=(${GPU_LIST:-5 7})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 LOG_DIR="$EXP_ROOT/logs/input_afflora_vs_layer9_$(date +%Y%m%d_%H%M%S)"
-mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs_retrieval" "$EXP_ROOT/docs"
+mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
 
 log() {
   echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_DIR/runner.log"
@@ -16,7 +16,7 @@ log() {
 has_metrics() {
   local pattern="$1"
   local path
-  for path in $EXP_ROOT/outputs_retrieval/$pattern; do
+  for path in $EXP_ROOT/outputs/retrieval/$pattern; do
     [[ -f "$path/metrics.json" ]] && return 0
   done
   return 1
@@ -36,9 +36,9 @@ PY
   local bias_tag="${bias/./p}"
   local alpha_tag="${alpha/./p}"
   local tag="input_aff_r64_s${s1_tag}_a${alpha_tag}_b${bias_tag}_seed${seed}"
-  local out_dir="$EXP_ROOT/outputs_retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   log "START gpu=$gpu tag=$tag"
-  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/scripts/train_embedding_retrieval.py" \
+  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant afflora \
     --output-dir "$out_dir" \
@@ -54,10 +54,10 @@ run_layer_job() {
   local gpu="$1"
   local seed="$2"
   local tag="matched_layer9_lora_r13_seed${seed}"
-  local out_dir="$EXP_ROOT/outputs_retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   local targets="layers.9.self_attn.q_proj,layers.9.self_attn.k_proj,layers.9.self_attn.v_proj,layers.9.self_attn.o_proj"
   log "START gpu=$gpu tag=$tag"
-  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/scripts/train_embedding_retrieval.py" \
+  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant hidden_lora \
     --output-dir "$out_dir" \
@@ -113,5 +113,5 @@ for job in "${JOBS[@]}"; do
 done
 
 wait
-"$PY" "$EXP_ROOT/scripts/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
+"$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
 log "input AffLoRA vs layer9 finished"

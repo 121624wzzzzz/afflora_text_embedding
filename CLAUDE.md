@@ -1,4 +1,4 @@
-# afflora_embedding_exp
+# afflora_text_embedding
 
 ## 项目概述
 
@@ -9,23 +9,27 @@ Embedding 模型的参数高效微调实验，核心是 **AffLoRA**——在冻�
 ## 目录结构
 
 ```
-emb/                                     ← 模型存放目录
-├── Qwen3-Embedding-0.6B/               ← 基础模型（0.6B）
-├── Qwen3-Embedding-4B/                 ← 基础模型（4B）
-├── Qwen3-Embedding-8B/                 ← 基础模型（8B）
-└── afflora_embedding_exp/              ← 实验项目（本目录）
-    ├── src/embedding_afflora.py        ← 核心：AffLoRA 模块定义
-    ├── scripts/
-    │   ├── train_embedding_afflora.py  ← 主训练脚本（STS 检索任务）
-    │   ├── train_embedding_retrieval.py ← 另一个训练脚本
-    │   ├── run_*.sh                    ← 各种 bash 启动脚本
-    │   └── summarize_results.py        ← 结果汇总
-    ├── configs/
-    │   └── embedding_afflora.yaml      ← 主配置文件
-    ├── outputs/                        ← STS 任务输出
-    ├── outputs_retrieval/              ← 检索任务输出（主要实验结果）
-    ├── logs/                           ← 训练日志
-    └── docs/summary.{json,md}          ← 实验结果汇总
+afflora_text_embedding/                  ← 项目根目录（独立 git 仓库）
+├── src/embedding_afflora.py            ← 核心：AffLoRA 模块定义
+├── train/                              ← Python 训练脚本
+│   ├── train_embedding_afflora.py      ← STS 任务训练
+│   ├── train_embedding_retrieval.py    ← 检索任务训练
+│   └── summarize_results.py            ← 结果汇总
+├── run/                                ← Shell 启动脚本
+│   ├── run_main.sh                     ← STS 任务启动
+│   ├── run_retrieval.sh                ← 检索任务启动
+│   └── run_*.sh                        ← 各种实验 sweep
+├── configs/                            ← YAML 配置文件
+├── models/                             ← 基础模型权重（gitignored）
+│   ├── Qwen3-Embedding-0.6B/
+│   ├── Qwen3-Embedding-4B/
+│   ├── Qwen3-Embedding-8B/
+│   └── BGE-M3/
+├── outputs/                            ← 实验输出（gitignored）
+│   ├── sts/                            ← STS 任务结果
+│   └── retrieval/                      ← 检索任务结果
+├── logs/                               ← 训练日志（gitignored）
+└── docs/summary.{json,md}              ← 实验结果汇总
 ```
 
 ## Conda 环境

@@ -9,7 +9,7 @@ CONFIG_8B="$EXP_ROOT/configs/retrieval_afflora_input_8b.yaml"
 GPU_LIST=(${GPU_LIST:-5 6 7})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 LOG_DIR="$EXP_ROOT/logs/input_afflora_followups_$(date +%Y%m%d_%H%M%S)"
-mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs_retrieval" "$EXP_ROOT/docs"
+mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
 
 log() {
   echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_DIR/runner.log"
@@ -18,7 +18,7 @@ log() {
 has_metrics() {
   local pattern="$1"
   local path
-  for path in $EXP_ROOT/outputs_retrieval/$pattern; do
+  for path in $EXP_ROOT/outputs/retrieval/$pattern; do
     [[ -f "$path/metrics.json" ]] && return 0
   done
   return 1
@@ -41,9 +41,9 @@ run_train() {
   local gpu="$1"
   local tag="$2"
   shift 2
-  local out_dir="$EXP_ROOT/outputs_retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   log "START gpu=$gpu tag=$tag"
-  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/scripts/train_embedding_retrieval.py" \
+  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --output-dir "$out_dir" \
     "$@" \
     > "$LOG_DIR/${tag}.log" 2>&1
@@ -213,5 +213,5 @@ for job in "${JOBS[@]}"; do
 done
 
 wait
-"$PY" "$EXP_ROOT/scripts/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
+"$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
 log "input AffLoRA followups finished"

@@ -428,7 +428,7 @@ def main() -> None:
         cfg["model"]["torch_dtype"] = args.torch_dtype
 
     run_id = time.strftime("%Y%m%d_%H%M%S")
-    output_dir = Path(args.output_dir or ROOT / "outputs_retrieval" / f"{run_id}_{args.variant}")
+    output_dir = Path(args.output_dir or ROOT / "outputs/retrieval" / f"{run_id}_{args.variant}")
     print(json.dumps({"event": "start", "variant": args.variant, "output_dir": str(output_dir)}, ensure_ascii=False), flush=True)
     if args.dry_run:
         print(json.dumps({"event": "dry_run_ok", "config": cfg}, ensure_ascii=False), flush=True)

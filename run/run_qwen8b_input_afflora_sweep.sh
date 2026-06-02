@@ -11,7 +11,7 @@ S1S=(${S1S:-10 14 18})
 SEEDS=(${SEEDS:-42 43 44})
 BIAS="${BIAS:-0.5}"
 LOG_DIR="$EXP_ROOT/logs/qwen8b_input_afflora_sweep_$(date +%Y%m%d_%H%M%S)"
-mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs_retrieval" "$EXP_ROOT/docs"
+mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
 
 log() {
   echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_DIR/runner.log"
@@ -20,7 +20,7 @@ log() {
 has_metrics() {
   local pattern="$1"
   local path
-  for path in $EXP_ROOT/outputs_retrieval/$pattern; do
+  for path in $EXP_ROOT/outputs/retrieval/$pattern; do
     [[ -f "$path/metrics.json" ]] && return 0
   done
   return 1
@@ -49,9 +49,9 @@ run_job() {
   s1_tag="$(tag_float "$s1")"
   bias_tag="$(tag_float "$BIAS")"
   tag="qwen8b_input_aff_r${rank}_s${s1_tag}_b${bias_tag}_seed${seed}"
-  out_dir="$EXP_ROOT/outputs_retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   log "START gpu=$gpu tag=$tag"
-  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/scripts/train_embedding_retrieval.py" \
+  CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant afflora \
     --output-dir "$out_dir" \
@@ -98,5 +98,5 @@ for job in "${JOBS[@]}"; do
 done
 
 wait
-"$PY" "$EXP_ROOT/scripts/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
+"$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
 log "qwen8b input-AffLoRA sweep finished"
