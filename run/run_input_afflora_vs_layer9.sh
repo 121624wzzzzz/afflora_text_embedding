@@ -8,19 +8,7 @@ GPU_LIST=(${GPU_LIST:-5 7})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 LOG_DIR="$EXP_ROOT/logs/input_afflora_vs_layer9_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
-
-log() {
-  echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_DIR/runner.log"
-}
-
-has_metrics() {
-  local pattern="$1"
-  local path
-  for path in $EXP_ROOT/outputs/retrieval/$pattern; do
-    [[ -f "$path/metrics.json" ]] && return 0
-  done
-  return 1
-}
+source "$EXP_ROOT/run/common.sh"
 
 run_aff_job() {
   local gpu="$1"
@@ -37,7 +25,7 @@ PY
   local alpha_tag="${alpha/./p}"
   local tag="input_aff_r64_s${s1_tag}_a${alpha_tag}_b${bias_tag}_seed${seed}"
   local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
-  log "START gpu=$gpu tag=$tag"
+  log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant afflora \
@@ -47,7 +35,7 @@ PY
     --afflora-bias-scale "$bias" \
     --seed "$seed" \
     > "$LOG_DIR/${tag}.log" 2>&1
-  log "DONE gpu=$gpu tag=$tag"
+  log_tee "DONE gpu=$gpu tag=$tag"
 }
 
 run_layer_job() {
@@ -56,7 +44,7 @@ run_layer_job() {
   local tag="matched_layer9_lora_r13_seed${seed}"
   local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   local targets="layers.9.self_attn.q_proj,layers.9.self_attn.k_proj,layers.9.self_attn.v_proj,layers.9.self_attn.o_proj"
-  log "START gpu=$gpu tag=$tag"
+  log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant hidden_lora \
@@ -66,7 +54,7 @@ run_layer_job() {
     --lora-target-modules "$targets" \
     --seed "$seed" \
     > "$LOG_DIR/${tag}.log" 2>&1
-  log "DONE gpu=$gpu tag=$tag"
+  log_tee "DONE gpu=$gpu tag=$tag"
 }
 
 declare -a JOBS=()
@@ -76,20 +64,20 @@ for seed in 42 43 44; do
       s1_tag="${s1/./p}"
       bias_tag="${bias/./p}"
       if has_metrics "*_input_aff_r64_s${s1_tag}_*_b${bias_tag}_seed${seed}"; then
-        log "SKIP existing input_aff s1=$s1 bias=$bias seed=$seed"
+        log_tee "SKIP existing input_aff s1=$s1 bias=$bias seed=$seed"
       else
         JOBS+=("aff|${s1}|${bias}|${seed}")
       fi
     done
   done
   if has_metrics "*_matched_layer9_lora_r13_seed${seed}"; then
-    log "SKIP existing layer9 seed=$seed"
+    log_tee "SKIP existing layer9 seed=$seed"
   else
     JOBS+=("layer9|0|0|${seed}")
   fi
 done
 
-log "input AffLoRA vs layer9 jobs=${#JOBS[@]} gpus=${GPU_LIST[*]} max_parallel=$MAX_PARALLEL"
+log_tee "input AffLoRA vs layer9 jobs=${#JOBS[@]} gpus=${GPU_LIST[*]} max_parallel=$MAX_PARALLEL"
 if command -v nvidia-smi >/dev/null 2>&1; then
   nvidia-smi | tee "$LOG_DIR/nvidia_smi_start.log" >/dev/null
 fi
@@ -114,4 +102,4 @@ done
 
 wait
 "$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
-log "input AffLoRA vs layer9 finished"
+log_tee "input AffLoRA vs layer9 finished"

@@ -12,19 +12,7 @@ RANK="${RANK:-13}"
 ALPHA="${ALPHA:-26}"
 LOG_DIR="$EXP_ROOT/logs/matched_hidden_layer_sweep_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
-
-log() {
-  echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_DIR/runner.log"
-}
-
-has_metrics() {
-  local pattern="$1"
-  local path
-  for path in $EXP_ROOT/outputs/retrieval/$pattern; do
-    [[ -f "$path/metrics.json" ]] && return 0
-  done
-  return 1
-}
+source "$EXP_ROOT/run/common.sh"
 
 run_layer_job() {
   local gpu="$1"
@@ -33,7 +21,7 @@ run_layer_job() {
   local tag="matched_layer${layer}_lora_r${RANK}_seed${seed}"
   local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
   local targets="layers.${layer}.self_attn.q_proj,layers.${layer}.self_attn.k_proj,layers.${layer}.self_attn.v_proj,layers.${layer}.self_attn.o_proj"
-  log "START gpu=$gpu tag=$tag"
+  log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
     --variant hidden_lora \
@@ -43,21 +31,21 @@ run_layer_job() {
     --lora-target-modules "$targets" \
     --seed "$seed" \
     > "$LOG_DIR/${tag}.log" 2>&1
-  log "DONE gpu=$gpu tag=$tag"
+  log_tee "DONE gpu=$gpu tag=$tag"
 }
 
 declare -a JOBS=()
 for layer in "${LAYERS[@]}"; do
   for seed in "${SEEDS[@]}"; do
     if has_metrics "*_matched_layer${layer}_lora_r${RANK}_seed${seed}"; then
-      log "SKIP existing layer=$layer rank=$RANK seed=$seed"
+      log_tee "SKIP existing layer=$layer rank=$RANK seed=$seed"
     else
       JOBS+=("${layer}|${seed}")
     fi
   done
 done
 
-log "matched hidden layer sweep jobs=${#JOBS[@]} layers=${LAYERS[*]} seeds=${SEEDS[*]} gpus=${GPU_LIST[*]} max_parallel=$MAX_PARALLEL"
+log_tee "matched hidden layer sweep jobs=${#JOBS[@]} layers=${LAYERS[*]} seeds=${SEEDS[*]} gpus=${GPU_LIST[*]} max_parallel=$MAX_PARALLEL"
 if command -v nvidia-smi >/dev/null 2>&1; then
   nvidia-smi | tee "$LOG_DIR/nvidia_smi_start.log" >/dev/null
 fi
@@ -78,4 +66,4 @@ done
 
 wait
 "$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
-log "matched hidden layer sweep finished"
+log_tee "matched hidden layer sweep finished"

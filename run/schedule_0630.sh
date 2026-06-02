@@ -5,7 +5,7 @@ EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 LOG_DIR="$EXP_ROOT/logs/scheduler"
 mkdir -p "$LOG_DIR"
 
-RUN_CMD="cd '$EXP_ROOT' && bash '$EXP_ROOT/scripts/run_main.sh' >> '$LOG_DIR/at_run.log' 2>&1"
+RUN_CMD="cd '$EXP_ROOT' && bash '$EXP_ROOT/run/run_main.sh' >> '$LOG_DIR/at_run.log' 2>&1"
 STAMP="$(date '+%Y-%m-%d %H:%M:%S')"
 
 if command -v at >/dev/null 2>&1; then

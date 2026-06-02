@@ -10,44 +10,19 @@ GPU_LIST=(${GPU_LIST:-5 6 7})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 LOG_DIR="$EXP_ROOT/logs/input_afflora_followups_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
-
-log() {
-  echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_DIR/runner.log"
-}
-
-has_metrics() {
-  local pattern="$1"
-  local path
-  for path in $EXP_ROOT/outputs/retrieval/$pattern; do
-    [[ -f "$path/metrics.json" ]] && return 0
-  done
-  return 1
-}
-
-alpha_from_s1_rank() {
-  local s1="$1"
-  local rank="$2"
-  python3 - <<PY
-print(float("$s1") * int("$rank"))
-PY
-}
-
-tag_float() {
-  local value="$1"
-  echo "${value/./p}"
-}
+source "$EXP_ROOT/run/common.sh"
 
 run_train() {
   local gpu="$1"
   local tag="$2"
   shift 2
   local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
-  log "START gpu=$gpu tag=$tag"
+  log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --output-dir "$out_dir" \
     "$@" \
     > "$LOG_DIR/${tag}.log" 2>&1
-  log "DONE gpu=$gpu tag=$tag"
+  log_tee "DONE gpu=$gpu tag=$tag"
 }
 
 run_combo_job() {
@@ -129,7 +104,7 @@ for seed in 42 43 44; do
       s1_tag="$(tag_float "$s1")"
       bias_tag="$(tag_float "$bias")"
       if has_metrics "*_hidden_r8_input_aff_r64_s${s1_tag}_b${bias_tag}_seed${seed}" || { [[ "$s1" == "10" && "$bias" == "0.5" ]] && has_metrics "*_hidden_r8_input_aff_r64_s10_seed${seed}"; }; then
-        log "SKIP existing combo s1=$s1 bias=$bias seed=$seed"
+        log_tee "SKIP existing combo s1=$s1 bias=$bias seed=$seed"
       else
         JOBS+=("combo|${s1}|${bias}|${seed}")
       fi
@@ -143,7 +118,7 @@ for rank in 16 32 128; do
     for seed in 42 43 44; do
       s1_tag="$(tag_float "$s1")"
       if has_metrics "*_input_aff_r${rank}_s${s1_tag}_b0p5_seed${seed}"; then
-        log "SKIP existing aff rank=$rank s1=$s1 seed=$seed"
+        log_tee "SKIP existing aff rank=$rank s1=$s1 seed=$seed"
       else
         JOBS+=("affrank|${rank}|${s1}|${seed}")
       fi
@@ -154,12 +129,12 @@ done
 # 4B/8B input-AffLoRA smoke tests, three seeds each.
 for seed in 42 43 44; do
   if has_metrics "*_qwen4b_input_aff_r64_s14_b0p5_seed${seed}"; then
-    log "SKIP existing qwen4b aff seed=$seed"
+    log_tee "SKIP existing qwen4b aff seed=$seed"
   else
     JOBS+=("bigaff|qwen4b|${CONFIG_4B}|${seed}")
   fi
   if has_metrics "*_qwen8b_input_aff_r64_s14_b0p5_seed${seed}"; then
-    log "SKIP existing qwen8b aff seed=$seed"
+    log_tee "SKIP existing qwen8b aff seed=$seed"
   else
     JOBS+=("bigaff|qwen8b|${CONFIG_8B}|${seed}")
   fi
@@ -169,14 +144,14 @@ done
 for rank in 1 2 4 8; do
   for seed in 42 43 44; do
     if has_metrics "*_emb_lora_r${rank}_seed${seed}"; then
-      log "SKIP existing emb_lora rank=$rank seed=$seed"
+      log_tee "SKIP existing emb_lora rank=$rank seed=$seed"
     else
       JOBS+=("emblora|${rank}|0|${seed}")
     fi
   done
 done
 
-log "input AffLoRA followups jobs=${#JOBS[@]} gpus=${GPU_LIST[*]} max_parallel=$MAX_PARALLEL"
+log_tee "input AffLoRA followups jobs=${#JOBS[@]} gpus=${GPU_LIST[*]} max_parallel=$MAX_PARALLEL"
 if command -v nvidia-smi >/dev/null 2>&1; then
   nvidia-smi | tee "$LOG_DIR/nvidia_smi_start.log" >/dev/null
 fi
@@ -201,7 +176,7 @@ for job in "${JOBS[@]}"; do
       run_emb_lora_job "$gpu" "$a" "$c" &
       ;;
     *)
-      log "unknown job kind=$kind"
+      log_tee "unknown job kind=$kind"
       exit 1
       ;;
   esac
@@ -214,4 +189,4 @@ done
 
 wait
 "$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
-log "input AffLoRA followups finished"
+log_tee "input AffLoRA followups finished"

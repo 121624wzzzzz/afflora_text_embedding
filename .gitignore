@@ -12,6 +12,9 @@ __pycache__/
 # Model weights (independent HuggingFace clones, downloaded separately)
 models/
 
+# HF cache (auto-created by training scripts)
+data/
+
 # Experiment outputs & logs (large files, not versioned)
 outputs/
 logs/

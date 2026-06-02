@@ -5,16 +5,13 @@ import argparse
 import json
 import math
 import os
-import random
 import sys
 import time
 from pathlib import Path
 from typing import Any
 
-import numpy as np
 import torch
 import torch.nn.functional as F
-import yaml
 from datasets import load_dataset
 from peft import LoraConfig, TaskType, get_peft_model
 from torch.utils.data import DataLoader, Dataset
@@ -22,6 +19,7 @@ from transformers import AutoModel, AutoTokenizer, get_cosine_schedule_with_warm
 
 ROOT = Path(__file__).absolute().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "train"))
 
 from embedding_afflora import (  # noqa: E402
     EmbeddingAffineConfig,
@@ -29,60 +27,17 @@ from embedding_afflora import (  # noqa: E402
     save_embedding_affine,
     trainable_summary,
 )
-
-
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--config", default=str(ROOT / "configs" / "retrieval_afflora.yaml"))
-    parser.add_argument(
-        "--variant",
-        choices=["frozen_base", "hidden_lora", "emb_lora", "afflora", "afflora_hidden_lora", "full_finetune"],
-        required=True,
-    )
-    parser.add_argument("--output-dir", default=None)
-    parser.add_argument("--max-train-samples", type=int, default=None)
-    parser.add_argument("--max-eval-queries", type=int, default=None)
-    parser.add_argument("--max-steps", type=int, default=None)
-    parser.add_argument("--afflora-rank", type=int, default=None)
-    parser.add_argument("--afflora-alpha", type=float, default=None)
-    parser.add_argument("--afflora-bias-scale", type=float, default=None)
-    parser.add_argument("--lora-rank", type=int, default=None)
-    parser.add_argument("--lora-alpha", type=int, default=None)
-    parser.add_argument("--lora-target-modules", default=None)
-    parser.add_argument("--lora-layers-to-transform", default=None)
-    parser.add_argument("--learning-rate", type=float, default=None)
-    parser.add_argument("--torch-dtype", default=None)
-    parser.add_argument("--seed", type=int, default=None)
-    parser.add_argument("--dry-run", action="store_true")
-    return parser.parse_args()
-
-
-def load_config(path: str | Path) -> dict[str, Any]:
-    with Path(path).open("r", encoding="utf-8") as f:
-        return yaml.safe_load(f)
-
-
-def set_seed(seed: int) -> None:
-    random.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
-    torch.cuda.manual_seed_all(seed)
-
-
-def get_device() -> torch.device:
-    return torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
-
-def last_token_pool(last_hidden_states: torch.Tensor, attention_mask: torch.Tensor) -> torch.Tensor:
-    left_padding = bool((attention_mask[:, -1].sum() == attention_mask.shape[0]).item())
-    if left_padding:
-        return last_hidden_states[:, -1]
-    lengths = attention_mask.sum(dim=1) - 1
-    return last_hidden_states[torch.arange(last_hidden_states.shape[0], device=last_hidden_states.device), lengths]
-
-
-def get_detailed_instruct(task_description: str, query: str) -> str:
-    return f"Instruct: {task_description}\nQuery:{query}"
+from common import (  # noqa: E402
+    load_config,
+    set_seed,
+    get_device,
+    last_token_pool,
+    get_detailed_instruct,
+    encode_texts,
+    get_rng_state,
+    set_rng_state,
+    print_event,
+)
 
 
 def make_doc(row: dict[str, Any]) -> str:
@@ -155,20 +110,6 @@ def load_retrieval_data(cfg: dict[str, Any]) -> dict[str, Any]:
         "corpus_ids": list(corpus_by_id.keys()),
         "corpus_texts": [corpus_by_id[doc_id] for doc_id in corpus_by_id],
     }
-
-
-def encode_texts(
-    model: torch.nn.Module,
-    tokenizer: Any,
-    texts: list[str],
-    max_length: int,
-    device: torch.device,
-) -> torch.Tensor:
-    batch = tokenizer(texts, padding=True, truncation=True, max_length=max_length, return_tensors="pt")
-    batch = {k: v.to(device) for k, v in batch.items()}
-    outputs = model(**batch)
-    embeddings = last_token_pool(outputs.last_hidden_state, batch["attention_mask"])
-    return F.normalize(embeddings, p=2, dim=1)
 
 
 @torch.no_grad()
@@ -283,19 +224,6 @@ def enable_affine_trainable(model: torch.nn.Module) -> None:
     for name, param in model.named_parameters():
         if ".affine." in name:
             param.requires_grad_(True)
-
-
-def get_rng_state() -> dict[str, Any]:
-    state: dict[str, Any] = {"cpu": torch.random.get_rng_state()}
-    if torch.cuda.is_available():
-        state["cuda"] = torch.cuda.get_rng_state_all()
-    return state
-
-
-def set_rng_state(state: dict[str, Any]) -> None:
-    torch.random.set_rng_state(state["cpu"])
-    if "cuda" in state and torch.cuda.is_available():
-        torch.cuda.set_rng_state_all(state["cuda"])
 
 
 def build_model(cfg: dict[str, Any], variant: str, device: torch.device) -> torch.nn.Module:

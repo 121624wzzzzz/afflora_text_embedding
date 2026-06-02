@@ -6,38 +6,9 @@ PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_afflora_input_0p6b.yaml}"
 LOG_DIR="$EXP_ROOT/logs/retrieval_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/retrieval" "$EXP_ROOT/docs"
-
-log() {
-  echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*"
-}
-
-choose_gpu() {
-  if command -v nvidia-smi >/dev/null 2>&1; then
-    nvidia-smi --query-gpu=index,memory.used --format=csv,noheader,nounits \
-      | awk -F, '{gsub(/ /,"",$1); gsub(/ /,"",$2); print $1, $2}' \
-      | sort -k2,2n \
-      | awk 'NR==1 {print $1}'
-  fi
-}
-
-if [[ -z "${CUDA_VISIBLE_DEVICES:-}" ]]; then
-  GPU="$(choose_gpu || true)"
-  if [[ -n "$GPU" ]]; then
-    export CUDA_VISIBLE_DEVICES="$GPU"
-  fi
-fi
-
-{
-  log "retrieval AffLoRA run started"
-  log "EXP_ROOT=$EXP_ROOT"
-  log "PY=$PY"
-  log "CONFIG=$CONFIG"
-  log "CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-unset}"
-  "$PY" -V
-  if command -v nvidia-smi >/dev/null 2>&1; then
-    nvidia-smi
-  fi
-} | tee "$LOG_DIR/env.log"
+source "$EXP_ROOT/run/common.sh"
+auto_gpu
+env_banner "retrieval AffLoRA run started"
 
 run_variant() {
   local variant="$1"
