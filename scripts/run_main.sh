@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/models/afflora_embedding"
+EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/embedding_afflora.yaml}"
 LOG_DIR="$EXP_ROOT/logs/$(date +%Y%m%d_%H%M%S)"

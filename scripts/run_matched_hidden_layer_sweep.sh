@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/models/afflora_embedding"
+EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_afflora_input_0p6b.yaml}"
 GPU_LIST=(${GPU_LIST:-5 6 7})
