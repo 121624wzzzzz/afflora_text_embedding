@@ -1,0 +1,52 @@
+run:
+  seed: 42
+
+model:
+  path: /home/wz/projects/mypro/im_exp/models/afflora_embedding/Qwen3-Embedding-0.6B
+  max_length: 256
+  torch_dtype: bfloat16
+  trust_remote_code: false
+
+data:
+  dataset_name: mteb/stsbenchmark-sts
+  dataset_fallbacks:
+    - mteb/stsbenchmark-sts
+    - sentence-transformers/stsb
+    - SetFit/stsb
+  dataset_config:
+  train_split: train
+  eval_split: validation
+  positive_threshold: 0.8
+
+train:
+  batch_size: 8
+  gradient_accumulation_steps: 4
+  epochs: 1
+  max_steps: 300
+  max_train_samples: 2400
+  learning_rate: 0.0002
+  weight_decay: 0.0
+  warmup_ratio: 0.03
+  temperature: 0.05
+  logging_steps: 10
+  fp16: false
+  query_instruction: "Given a sentence, retrieve a semantically similar sentence"
+
+eval:
+  batch_size: 16
+  max_eval_samples: 1000
+  query_instruction:
+
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: q_proj,k_proj,v_proj,o_proj
+
+afflora:
+  placement: input
+  rank: 16
+  alpha: 64
+  dropout: 0.0
+  bias_scale: 1.0
+  use_bias: true

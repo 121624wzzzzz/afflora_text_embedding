@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Model weights (independent HuggingFace clones, downloaded separately)
+Qwen3-Embedding-0.6B/
+Qwen3-Embedding-4B/
+Qwen3-Embedding-8B/
+BGE-M3/
+
+# Experiment outputs & logs (large files, not versioned)
+outputs/
+outputs_retrieval/
+logs/
+
+# Claude
+.claude/
