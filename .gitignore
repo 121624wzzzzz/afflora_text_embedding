@@ -10,10 +10,7 @@ __pycache__/
 .idea/
 
 # Model weights (independent HuggingFace clones, downloaded separately)
-Qwen3-Embedding-0.6B/
-Qwen3-Embedding-4B/
-Qwen3-Embedding-8B/
-BGE-M3/
+models/
 
 # Experiment outputs & logs (large files, not versioned)
 outputs/

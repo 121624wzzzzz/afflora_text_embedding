@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_embedding"
+EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG_0P6B="$EXP_ROOT/configs/retrieval_afflora_input_0p6b.yaml"
 CONFIG_4B="$EXP_ROOT/configs/retrieval_afflora_input_4b.yaml"

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_embedding"
+EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 LOG_DIR="$EXP_ROOT/logs/scheduler"
 mkdir -p "$LOG_DIR"
 
