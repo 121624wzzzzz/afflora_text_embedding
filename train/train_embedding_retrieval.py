@@ -321,6 +321,28 @@ def save_outputs(model: torch.nn.Module, cfg: dict[str, Any], args: argparse.Nam
         save_embedding_affine(model, output_dir / "adapter", EmbeddingAffineConfig(hidden_size=int(model.config.hidden_size), rank=int(aff_cfg["rank"]), alpha=float(aff_cfg["alpha"]), dropout=float(aff_cfg.get("dropout", 0.0)), bias_scale=float(aff_cfg.get("bias_scale", 1.0)), use_bias=bool(aff_cfg.get("use_bias", True)), placement=str(aff_cfg.get("placement", "input"))))
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="AffLoRA retrieval training")
+    parser.add_argument("--config", required=True, help="Path to YAML config file")
+    parser.add_argument("--variant", required=True, choices=["frozen_base", "hidden_lora", "emb_lora", "afflora", "afflora_hidden_lora", "full_finetune"])
+    parser.add_argument("--output-dir", default=None)
+    parser.add_argument("--seed", type=int, default=None)
+    parser.add_argument("--max-train-samples", type=int, default=None)
+    parser.add_argument("--max-eval-queries", type=int, default=None)
+    parser.add_argument("--max-steps", type=int, default=None)
+    parser.add_argument("--afflora-rank", type=int, default=None)
+    parser.add_argument("--afflora-alpha", type=float, default=None)
+    parser.add_argument("--afflora-bias-scale", type=float, default=None)
+    parser.add_argument("--lora-rank", type=int, default=None)
+    parser.add_argument("--lora-alpha", type=float, default=None)
+    parser.add_argument("--lora-target-modules", default=None)
+    parser.add_argument("--lora-layers-to-transform", default=None)
+    parser.add_argument("--learning-rate", type=float, default=None)
+    parser.add_argument("--torch-dtype", default=None)
+    parser.add_argument("--dry-run", action="store_true")
+    return parser.parse_args()
+
+
 def main() -> None:
     args = parse_args()
     cfg = load_config(args.config)

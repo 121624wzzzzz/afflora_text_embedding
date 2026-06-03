@@ -62,18 +62,22 @@ class EvalModel:
         return np.concatenate(all_embs, axis=0)
 
 
-def load_model_cfg(model_dir, adapter_dir, device):
+def load_model_cfg(model_dir, adapter_dir, device, variant="afflora"):
     tokenizer = AutoTokenizer.from_pretrained(model_dir, padding_side="left", trust_remote_code=True)
     model = AutoModel.from_pretrained(model_dir, trust_remote_code=True, torch_dtype=torch.float32)
     if adapter_dir:
         adapter_path = Path(adapter_dir)
-        cfg = json.loads((adapter_path / "embedding_affine_config.json").read_text())
-        emb_cfg = EmbeddingAffineConfig(
-            hidden_size=cfg["hidden_size"], rank=cfg["rank"], alpha=cfg["alpha"],
-            dropout=cfg.get("dropout", 0.0), bias_scale=cfg.get("bias_scale", 1.0),
-            use_bias=cfg.get("use_bias", True), placement=cfg.get("placement", "input"),
-        )
-        model = load_embedding_affine(model, adapter_path, emb_cfg)
+        if variant == "afflora":
+            cfg = json.loads((adapter_path / "embedding_affine_config.json").read_text())
+            emb_cfg = EmbeddingAffineConfig(
+                hidden_size=cfg["hidden_size"], rank=cfg["rank"], alpha=cfg["alpha"],
+                dropout=cfg.get("dropout", 0.0), bias_scale=cfg.get("bias_scale", 1.0),
+                use_bias=cfg.get("use_bias", True), placement=cfg.get("placement", "input"),
+            )
+            model = load_embedding_affine(model, adapter_path, emb_cfg)
+        elif variant == "hidden_lora":
+            from peft import PeftModel
+            model = PeftModel.from_pretrained(model, adapter_path)
     return model, tokenizer
 
 
@@ -205,15 +209,23 @@ def eval_retrieval(model, tokenizer, dataset_name, device, k=10, max_queries=300
 MODEL_CFG = {
     "0.6B": {
         "model_dir": str(ROOT / "models/Qwen3-Embedding-0.6B"),
-        "adapter_dir": str(ROOT / "outputs/retrieval/20260525_093222_input_aff_r128_s18_b0p5_seed44/adapter"),
+        "adapters": {
+            "afflora": str(ROOT / "outputs/retrieval/20260525_093222_input_aff_r128_s18_b0p5_seed44/adapter"),
+            "hidden_lora": str(ROOT / "outputs/retrieval/20260522_123157_hidden_lora_seed45/adapter"),
+        },
     },
     "4B": {
         "model_dir": str(ROOT / "models/Qwen3-Embedding-4B"),
-        "adapter_dir": str(ROOT / "outputs/retrieval/20260525_111310_qwen4b_input_aff_r256_s18_b0p5_seed43/adapter"),
+        "adapters": {
+            "afflora": str(ROOT / "outputs/retrieval/20260525_111310_qwen4b_input_aff_r256_s18_b0p5_seed43/adapter"),
+            "hidden_lora": str(ROOT / "outputs/retrieval/20260522_160124_qwen4b_hidden_r4_seed42/adapter"),
+        },
     },
     "8B": {
         "model_dir": str(ROOT / "models/Qwen3-Embedding-8B"),
-        "adapter_dir": str(ROOT / "outputs/retrieval/20260525_120731_qwen8b_input_aff_r128_s10_b0p5_seed42/adapter"),
+        "adapters": {
+            "afflora": str(ROOT / "outputs/retrieval/20260525_120731_qwen8b_input_aff_r128_s10_b0p5_seed42/adapter"),
+        },
     },
 }
 
@@ -240,9 +252,17 @@ def main():
     if out_path.exists():
         results = json.loads(out_path.read_text())
     else:
-        results = {"model": args.model, "frozen": {}, "afflora": {}}
+        results = {"model": args.model}
 
-    for mode, adapter in [("frozen", None), ("afflora", cfg["adapter_dir"])]:
+    # Ensure all mode keys exist
+    for mode in ["frozen", "hidden_lora", "afflora"]:
+        results.setdefault(mode, {})
+
+    modes = [("frozen", None, ""), ("hidden_lora", cfg["adapters"].get("hidden_lora"), "hidden_lora"), ("afflora", cfg["adapters"].get("afflora"), "afflora")]
+    # Only run modes that have adapter dirs defined (or frozen)
+    modes = [(name, adapter_dir, variant) for name, adapter_dir, variant in modes if not adapter_dir or Path(adapter_dir).exists()]
+
+    for mode, adapter_dir, variant in modes:
         todo = [(k, kind, ds_path, ek) for k, kind, ds_path, ek in TASKS if k not in results.get(mode, {})]
         if not todo:
             continue
@@ -251,7 +271,7 @@ def main():
         print(f"Model: {args.model} | Mode: {mode} | {len(todo)} tasks")
         print(f"{'='*60}")
 
-        model, tokenizer = load_model_cfg(cfg["model_dir"], adapter, device)
+        model, tokenizer = load_model_cfg(cfg["model_dir"], adapter_dir, device, variant=mode)
 
         for key, kind, ds_path, extra_kwargs in todo:
             t0 = time.time()
@@ -279,39 +299,32 @@ def main():
         del model
 
     # ── Summary ──
-    print(f"\n{'='*60}")
+    print(f"\n{'='*80}")
     print(f"Cross-task Evaluation: {args.model}")
-    print(f"{'='*60}")
-    print(f"{'Task':<30s} {'Kind':<16s} {'frozen':>10s} {'AffLoRA':>10s} {'Δ':>10s} {'Verdict':>12s}")
-    print("-" * 92)
+    print(f"{'='*80}")
+    print(f"{'Task':<30s} {'Kind':<16s} {'frozen':>10s} {'hidden_lora':>12s} {'AffLoRA':>10s}")
+    print("-" * 82)
 
     for key, kind, _, _ in TASKS:
         fr = results.get("frozen", {}).get(key, {})
+        hl = results.get("hidden_lora", {}).get(key, {})
         af = results.get("afflora", {}).get(key, {})
         if "error" in fr or "error" in af:
-            print(f"{key:<30s} {'error':<16s} {'—':>10s} {'—':>10s} {'—':>10s} {'—':>12s}")
+            print(f"{key:<30s} {'error':<16s} {'—':>10s} {'—':>12s} {'—':>10s}")
             continue
 
         # Extract primary metric
         if "spearman" in fr:
-            fv, av, mn = fr["spearman"], af["spearman"], "spearman"
+            fv, hlv, av, mn = fr["spearman"], hl.get("spearman", 0), af["spearman"], "spearman"
         elif "accuracy" in fr:
-            fv, av, mn = fr["accuracy"], af["accuracy"], "accuracy"
+            fv, hlv, av, mn = fr["accuracy"], hl.get("accuracy", 0), af["accuracy"], "accuracy"
         elif "ndcg@10" in fr:
-            fv, av, mn = fr["ndcg@10"], af["ndcg@10"], "ndcg@10"
+            fv, hlv, av, mn = fr["ndcg@10"], hl.get("ndcg@10", 0), af["ndcg@10"], "ndcg@10"
         else:
-            fv = av = 0.0
-            mn = "?"
+            continue
 
-        delta = av - fv
-        if abs(delta) < 0.005:
-            verdict = "≈ same"
-        elif delta > 0:
-            verdict = "↑ BETTER" if delta > 0.01 else "↑ slightly"
-        else:
-            verdict = "↓ WORSE" if delta < -0.01 else "↓ slightly"
-
-        print(f"{key:<30s} {kind:<16s} {fv:>10.4f}  {av:>10.4f}  {delta:>+9.4f}  {verdict:>12s}")
+        hl_str = f"{hlv:>10.4f}" if hl else f"{'—':>10s}"
+        print(f"{key:<30s} {kind:<16s} {fv:>10.4f}  {hl_str}  {av:>10.4f}")
 
     print(f"\nSaved: {out_path}")
 

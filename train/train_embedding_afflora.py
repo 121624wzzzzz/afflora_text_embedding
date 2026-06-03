@@ -304,6 +304,22 @@ def save_outputs(
         )
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="AffLoRA STS training")
+    parser.add_argument("--config", required=True, help="Path to YAML config file")
+    parser.add_argument("--variant", required=True, choices=["frozen_base", "hidden_lora", "afflora", "afflora_hidden_lora"])
+    parser.add_argument("--output-dir", default=None)
+    parser.add_argument("--max-train-samples", type=int, default=None)
+    parser.add_argument("--max-eval-samples", type=int, default=None)
+    parser.add_argument("--max-steps", type=int, default=None)
+    parser.add_argument("--afflora-rank", type=int, default=None)
+    parser.add_argument("--afflora-alpha", type=float, default=None)
+    parser.add_argument("--lora-rank", type=int, default=None)
+    parser.add_argument("--lora-alpha", type=float, default=None)
+    parser.add_argument("--dry-run", action="store_true")
+    return parser.parse_args()
+
+
 def main() -> None:
     args = parse_args()
     cfg = load_config(args.config)
