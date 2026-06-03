@@ -3,7 +3,7 @@ set -euo pipefail
 
 EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
-CONFIG="${CONFIG:-$EXP_ROOT/configs/embedding_afflora.yaml}"
+CONFIG="${CONFIG:-$EXP_ROOT/configs/sts.yaml}"
 LOG_DIR="$EXP_ROOT/logs/$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$LOG_DIR" "$EXP_ROOT/outputs/sts" "$EXP_ROOT/docs"
 source "$EXP_ROOT/run/common.sh"

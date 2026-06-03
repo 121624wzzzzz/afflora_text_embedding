@@ -3,9 +3,9 @@ set -euo pipefail
 
 EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
-CONFIG_0P6B="$EXP_ROOT/configs/retrieval_afflora_input_0p6b.yaml"
-CONFIG_4B="$EXP_ROOT/configs/retrieval_afflora_input_4b.yaml"
-CONFIG_8B="$EXP_ROOT/configs/retrieval_afflora_input_8b.yaml"
+CONFIG_0P6B="$EXP_ROOT/configs/retrieval_0.6B.yaml"
+CONFIG_4B="$EXP_ROOT/configs/retrieval_4B.yaml"
+CONFIG_8B="$EXP_ROOT/configs/retrieval_8B.yaml"
 GPU_LIST=(${GPU_LIST:-5 6 7})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 LOG_DIR="$EXP_ROOT/logs/input_afflora_followups_$(date +%Y%m%d_%H%M%S)"

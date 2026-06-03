@@ -10,7 +10,7 @@ esac
 
 EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
-CONFIG="$EXP_ROOT/configs/retrieval_afflora_input_${MODEL}.yaml"
+CONFIG="$EXP_ROOT/configs/retrieval_${MODEL^^}.yaml"
 GPU_LIST=(${GPU_LIST:-$DEFAULT_GPUS})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 RANKS=(${RANKS:-64 128 256})

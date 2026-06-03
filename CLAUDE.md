@@ -52,10 +52,14 @@ conda activate torch24
 
 ## 实验结果要点
 
-- frozen_base (0.6B): Spearman ~0.692
+以下为检索任务（BeIR/scifact, NDCG@10）结果：
+
+- frozen_base (0.6B): NDCG@10 ~0.692
 - full_finetune (0.6B): ~0.773
 - hidden_lora best (8B): ~0.813 (r=32)
 - afflora best (4B): ~0.809 (r=256)
 - afflora best (8B): ~0.803 (r=128)
+
+STS 任务使用 Spearman 秩相关系数评估（另见 `outputs/sts/`）。
 
 AffLoRA 仅训练 0.005-0.04% 参数即可接近/超过 hidden_lora 的表现。

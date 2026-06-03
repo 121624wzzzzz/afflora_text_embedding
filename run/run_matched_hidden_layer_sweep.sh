@@ -3,7 +3,7 @@ set -euo pipefail
 
 EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
-CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_afflora_input_0p6b.yaml}"
+CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_0.6B.yaml}"
 GPU_LIST=(${GPU_LIST:-5 6 7})
 MAX_PARALLEL="${MAX_PARALLEL:-${#GPU_LIST[@]}}"
 LAYERS=(${LAYERS:-0 3 6 9 12 18 21 27})
