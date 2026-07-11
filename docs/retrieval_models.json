@@ -1,0 +1,3137 @@
+{
+  "runs": [
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed44__20260525-093222",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7579605657922097,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale18__bias0.5__seed44__20260525-093222/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale14__bias0.5__seed42__20260525-092621",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7548649846171802,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale14__bias0.5__seed42__20260525-092621/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed42__20260525-092924",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7542595783688406,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale18__bias0.5__seed42__20260525-092924/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale10__bias0.5__seed42__20260525-092314",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7536884388351102,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale10__bias0.5__seed42__20260525-092314/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed43__20260525-093216",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7530896727502013,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale18__bias0.5__seed43__20260525-093216/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale14__bias0.5__seed43__20260525-092913",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7487895509836924,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale14__bias0.5__seed43__20260525-092913/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale14__bias0.5__seed44__20260525-092921",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7468675737649768,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale14__bias0.5__seed44__20260525-092921/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale10__bias0.5__seed43__20260525-092516",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7391598755425348,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale10__bias0.5__seed43__20260525-092516/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale14__bias0.5__seed42__20260525-074920",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7378458466418399,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale14__bias0.5__seed42__20260525-074920/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias1__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale14__bias1__seed43__20260525-080120",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.736915563532008,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale14__bias1__seed43__20260525-080120/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale18__bias0.5__seed44__20260525-092259",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.735697168243881,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale18__bias0.5__seed44__20260525-092259/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale14__bias0.5__seed43__20260525-075825",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7344361065214107,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale14__bias0.5__seed43__20260525-075825/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale10__bias0.5__seed44__20260525-092607",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7335482204770004,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale10__bias0.5__seed44__20260525-092607/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias1__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale14__bias1__seed42__20260525-074920",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7307964098799206,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale14__bias1__seed42__20260525-074920/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale14__bias0.5__seed44__20260525-091951",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7292230533035534,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale14__bias0.5__seed44__20260525-091951/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale14__bias0.5__seed42__20260525-090747",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7268209431453236,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale14__bias0.5__seed42__20260525-090747/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale10__bias0.5__seed44__20260525-091643",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7263149401026812,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale10__bias0.5__seed44__20260525-091643/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale14__bias0.5__seed44__20260525-081027",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7259108854760997,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale14__bias0.5__seed44__20260525-081027/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale5__bias0.5__seed42__20260525-074313",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7249514830937989,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale5__bias0.5__seed42__20260525-074313/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias1__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale14__bias1__seed44__20260525-081030",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.724816078979689,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale14__bias1__seed44__20260525-081030/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale18__bias0.5__seed42__20260525-091958",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7247135001608284,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale18__bias0.5__seed42__20260525-091958/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed44__20260525-080728",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7235829274234127,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias0.5__seed44__20260525-080728/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias1__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias1__seed44__20260525-080730",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7232419875771603,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias1__seed44__20260525-080730/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias1__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias1__seed42__20260525-074612",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7221956558804955,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias1__seed42__20260525-074612/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale10__bias0.5__seed42__20260525-090346",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7219447856948898,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale10__bias0.5__seed42__20260525-090346/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed43__20260525-075526",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7214944095385425,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias0.5__seed43__20260525-075526/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale18__bias0.5__seed42__20260525-091048",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7199334974978797,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale18__bias0.5__seed42__20260525-091048/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale14__bias0.5__seed42__20260525-091653",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7188273040942147,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale14__bias0.5__seed42__20260525-091653/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale18__bias0.5__seed44__20260525-091337",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7185923942969299,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale18__bias0.5__seed44__20260525-091337/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed42__20260525-073206",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7182150514351412,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias0.5__seed42__20260525-073206/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias0.5__seed42__20260525-074612",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7182150514351412,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias0.5__seed42__20260525-074612/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale18__bias0.5__seed43__20260525-092208",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7173398058650838,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale18__bias0.5__seed43__20260525-092208/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias1__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale10__bias1__seed43__20260525-075816",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7172480568215375,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale10__bias1__seed43__20260525-075816/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale5__bias0.5__seed44__20260525-080425",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7163382776445705,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale5__bias0.5__seed44__20260525-080425/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale14__bias0.5__seed43__20260525-091905",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7154252642117853,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale14__bias0.5__seed43__20260525-091905/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias1__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale5__bias1__seed43__20260525-075519",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.713386548622042,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale5__bias1__seed43__20260525-075519/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias1__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale5__bias1__seed44__20260525-080427",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7132528420185783,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale5__bias1__seed44__20260525-080427/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale10__bias0.5__seed42__20260525-091352",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7126809583467218,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale10__bias0.5__seed42__20260525-091352/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale14__bias0.5__seed43__20260525-091000",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7119597822361957,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale14__bias0.5__seed43__20260525-091000/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale5__bias0.5__seed43__20260525-075216",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7119242656119208,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale5__bias0.5__seed43__20260525-075216/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale14__bias0.5__seed44__20260525-091035",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7118986682797485,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale14__bias0.5__seed44__20260525-091035/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale18__bias0.5__seed43__20260525-091301",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7107117681607604,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale18__bias0.5__seed43__20260525-091301/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias1__seed42",
+      "directory_name": "qwen3-0.6b__afflora__r64__scale5__bias1__seed42__20260525-074313",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7105578237124918,
+      "trainable": 132096,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r64__scale5__bias1__seed42__20260525-074313/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r32__scale10__bias0.5__seed43__20260525-091603",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7087728503506848,
+      "trainable": 66560,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r32__scale10__bias0.5__seed43__20260525-091603/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale10__bias0.5__seed43__20260525-090651",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7080559274405411,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale10__bias0.5__seed43__20260525-090651/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r16__scale10__bias0.5__seed44__20260525-090735",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7048518347573478,
+      "trainable": 33792,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r16__scale10__bias0.5__seed44__20260525-090735/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed42",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed42__20260525-085127",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7462592401475363,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed42__20260525-085127/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed42",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed42__20260525-085127",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7454004962906762,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed42__20260525-085127/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed42",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed42__20260525-073507",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7444411866045438,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed42__20260525-073507/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed42",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed42__20260525-085127",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7443239313101181,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed42__20260525-085127/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed43",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed43__20260525-085935",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7430119919549654,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed43__20260525-085935/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed43",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed43__20260525-085535",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7362109968028221,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed43__20260525-085535/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed43",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed43__20260525-085534",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7361697775022752,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed43__20260525-085534/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed43",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed43__20260525-085534",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7349382465623976,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed43__20260525-085534/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed44",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed44__20260525-085935",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7187047171156283,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8__seed44__20260525-085935/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed44",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed44__20260525-090336",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7144890381657256,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8__seed44__20260525-090336/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed44",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed44__20260525-090336",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7135871738183505,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8__seed44__20260525-090336/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed44",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed44__20260525-085935",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7118169806246656,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed44__20260525-085935/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r8__seed42",
+      "directory_name": "qwen3-0.6b__emb-lora__r8__seed42__20260525-100826",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 42,
+      "ndcg@10": 0.7621126744942538,
+      "trainable": 1221544,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r8__seed42__20260525-100826/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r8__seed43",
+      "directory_name": "qwen3-0.6b__emb-lora__r8__seed43__20260525-100826",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 43,
+      "ndcg@10": 0.7473609802626673,
+      "trainable": 1221544,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r8__seed43__20260525-100826/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r8__seed44",
+      "directory_name": "qwen3-0.6b__emb-lora__r8__seed44__20260525-101137",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 44,
+      "ndcg@10": 0.7464014829103631,
+      "trainable": 1221544,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r8__seed44__20260525-101137/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r4__seed43",
+      "directory_name": "qwen3-0.6b__emb-lora__r4__seed43__20260525-100410",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 43,
+      "ndcg@10": 0.7313051916074822,
+      "trainable": 610772,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r4__seed43__20260525-100410/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r4__seed42",
+      "directory_name": "qwen3-0.6b__emb-lora__r4__seed42__20260525-100226",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 42,
+      "ndcg@10": 0.7280997224588139,
+      "trainable": 610772,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r4__seed42__20260525-100226/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r4__seed44",
+      "directory_name": "qwen3-0.6b__emb-lora__r4__seed44__20260525-100826",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 44,
+      "ndcg@10": 0.7196485389467016,
+      "trainable": 610772,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r4__seed44__20260525-100826/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r2__seed43",
+      "directory_name": "qwen3-0.6b__emb-lora__r2__seed43__20260525-095924",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 43,
+      "ndcg@10": 0.7154652528888932,
+      "trainable": 305386,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r2__seed43__20260525-095924/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r2__seed44",
+      "directory_name": "qwen3-0.6b__emb-lora__r2__seed44__20260525-100046",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 44,
+      "ndcg@10": 0.7087295390325087,
+      "trainable": 305386,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r2__seed44__20260525-100046/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r1__seed43",
+      "directory_name": "qwen3-0.6b__emb-lora__r1__seed43__20260525-095332",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 43,
+      "ndcg@10": 0.7026300495582353,
+      "trainable": 152693,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r1__seed43__20260525-095332/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r2__seed42",
+      "directory_name": "qwen3-0.6b__emb-lora__r2__seed42__20260525-095730",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 42,
+      "ndcg@10": 0.7018519776758047,
+      "trainable": 305386,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r2__seed42__20260525-095730/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r1__seed42",
+      "directory_name": "qwen3-0.6b__emb-lora__r1__seed42__20260522-102902",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 42,
+      "ndcg@10": 0.701364901535565,
+      "trainable": 152693,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r1__seed42__20260522-102902/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r1__seed42",
+      "directory_name": "qwen3-0.6b__emb-lora__r1__seed42__20260525-095029",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 42,
+      "ndcg@10": 0.701364901535565,
+      "trainable": 152693,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r1__seed42__20260525-095029/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r1__seed44",
+      "directory_name": "qwen3-0.6b__emb-lora__r1__seed44__20260525-095334",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 44,
+      "ndcg@10": 0.6987158536421121,
+      "trainable": 152693,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r1__seed44__20260525-095334/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__frozen-base__eval-bs16__corpus-bs32__seed42",
+      "directory_name": "qwen3-0.6b__frozen-base__eval-bs16__corpus-bs32__seed42__20260522-095132",
+      "model": "qwen3-0.6b",
+      "variant": "frozen_base",
+      "seed": 42,
+      "ndcg@10": 0.6924510450797489,
+      "trainable": 0,
+      "adapter": null
+    },
+    {
+      "name": "qwen3-0.6b__full-finetune__seed42",
+      "directory_name": "qwen3-0.6b__full-finetune__seed42__20260522-103207",
+      "model": "qwen3-0.6b",
+      "variant": "full_finetune",
+      "seed": 42,
+      "ndcg@10": 0.7734059162455589,
+      "trainable": 595776512,
+      "adapter": null
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16__seed45",
+      "directory_name": "qwen3-0.6b__hidden-lora__r16__seed45__20260522-123157",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 45,
+      "ndcg@10": 0.7704268762432688,
+      "trainable": 4587520,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r16__seed45__20260522-123157/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__r16__seed43__20260522-110246",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7611319823903959,
+      "trainable": 4587520,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r16__seed43__20260522-110246/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__r16__seed42__20260522-095220",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7610681689311821,
+      "trainable": 4587520,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r16__seed42__20260522-095220/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__r16__seed44__20260522-110246",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7436173207412079,
+      "trainable": 4587520,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r16__seed44__20260522-110246/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r4__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__r4__seed42__20260522-130336",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7396184222570046,
+      "trainable": 1146880,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r4__seed42__20260522-130336/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r8__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__r8__seed42__20260522-130748",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7390352579739078,
+      "trainable": 2293760,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r8__seed42__20260522-130748/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r8__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__r8__seed43__20260522-130750",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7281100223892356,
+      "trainable": 2293760,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r8__seed43__20260522-130750/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-9__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-9__r13__seed42__20260525-075216",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7267270827303101,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-9__r13__seed42__20260525-075216/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16__seed46",
+      "directory_name": "qwen3-0.6b__hidden-lora__r16__seed46__20260522-123157",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 46,
+      "ndcg@10": 0.7261429233102882,
+      "trainable": 4587520,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r16__seed46__20260522-123157/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r4__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__r4__seed44__20260522-130336",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7250049290044833,
+      "trainable": 1146880,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r4__seed44__20260522-130336/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-6__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-6__r13__seed44__20260525-082836",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7216578813520427,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-6__r13__seed44__20260525-082836/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-21__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-21__r13__seed43__20260525-083706",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7189483309134056,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-21__r13__seed43__20260525-083706/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-21__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-21__r13__seed44__20260525-083706",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7188692479296488,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-21__r13__seed44__20260525-083706/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-6__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-6__r13__seed43__20260525-082835",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7186101854363158,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-6__r13__seed43__20260525-082835/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-9__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-9__r13__seed43__20260525-080127",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7183777934922527,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-9__r13__seed43__20260525-080127/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-6__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-6__r13__seed42__20260525-082835",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7173862212494051,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-6__r13__seed42__20260525-082835/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r4__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__r4__seed43__20260522-130336",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7173641727655701,
+      "trainable": 1146880,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r4__seed43__20260522-130336/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-12__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-12__r13__seed44__20260525-083135",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7169776346572925,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-12__r13__seed44__20260525-083135/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-9__r3__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-9__r3__seed42__20260522-104902",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7160154077296003,
+      "trainable": 30720,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-9__r3__seed42__20260522-104902/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r8__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__r8__seed44__20260522-130750",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7146885114109238,
+      "trainable": 2293760,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r8__seed44__20260522-130750/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-12__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-12__r13__seed42__20260525-083133",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7144469961856665,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-12__r13__seed42__20260525-083133/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-21__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-21__r13__seed42__20260525-083703",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7135045442377718,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-21__r13__seed42__20260525-083703/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-9__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-9__r13__seed44__20260525-081324",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7128317643615475,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-9__r13__seed44__20260525-081324/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-12__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-12__r13__seed43__20260525-083134",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7117256242849362,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-12__r13__seed43__20260525-083134/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-3__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-3__r13__seed42__20260525-082536",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7071729730440885,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-3__r13__seed42__20260525-082536/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-0__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-0__r13__seed42__20260525-082230",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7065693083486909,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-0__r13__seed42__20260525-082230/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-3__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-3__r13__seed43__20260525-082536",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7063574201825311,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-3__r13__seed43__20260525-082536/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-18__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-18__r13__seed43__20260525-083422",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7057482790424865,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-18__r13__seed43__20260525-083422/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-3__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-3__r13__seed44__20260525-082537",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7044751369139616,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-3__r13__seed44__20260525-082537/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-0__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-0__r13__seed43__20260525-082230",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7043037347604972,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-0__r13__seed43__20260525-082230/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-27__r13__seed42__20260525-083942",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7024682678679871,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-27__r13__seed42__20260525-083942/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-0__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-0__r13__seed44__20260525-082230",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.701587282563072,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-0__r13__seed44__20260525-082230/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-18__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-18__r13__seed44__20260525-083423",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7013270320659538,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-18__r13__seed44__20260525-083423/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-18__r3__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-18__r3__seed42__20260522-104902",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7010560948775948,
+      "trainable": 30720,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-18__r3__seed42__20260522-104902/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-0__r3__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-0__r3__seed42__20260522-104901",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7001556562193334,
+      "trainable": 30720,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-0__r3__seed42__20260522-104901/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r13__seed44",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-27__r13__seed44__20260525-083946",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.6991766570840858,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-27__r13__seed44__20260525-083946/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r13__seed43",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-27__r13__seed43__20260525-083945",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.6990547032621179,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-27__r13__seed43__20260525-083945/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r3__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-27__r3__seed42__20260522-102630",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.697425773284008,
+      "trainable": 30720,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-27__r3__seed42__20260522-102630/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r3__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-27__r3__seed42__20260522-105039",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.697425773284008,
+      "trainable": 30720,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-27__r3__seed42__20260522-105039/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-18__r13__seed42",
+      "directory_name": "qwen3-0.6b__hidden-lora__layers-18__r13__seed42__20260525-083420",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.6956591979636345,
+      "trainable": 133120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__layers-18__r13__seed42__20260525-083420/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed43__20260525-111310",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.8094972610821543,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale18__bias0.5__seed43__20260525-111310/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r256__scale14__bias0.5__seed42__20260525-110543",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.8044687631652901,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale14__bias0.5__seed42__20260525-110543/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r256__scale10__bias0.5__seed44__20260525-105835",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.8032464141365472,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale10__bias0.5__seed44__20260525-105835/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r256__scale10__bias0.5__seed43__20260525-105834",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.803152362377115,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale10__bias0.5__seed43__20260525-105834/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed44__20260525-111310",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.8012664159163564,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale18__bias0.5__seed44__20260525-111310/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r256__scale14__bias0.5__seed43__20260525-110549",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.8006118881184141,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale14__bias0.5__seed43__20260525-110549/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r128__scale14__bias0.5__seed42__20260525-104350",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.798355510486227,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale14__bias0.5__seed42__20260525-104350/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed42__20260525-111306",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7955657303474597,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale18__bias0.5__seed42__20260525-111306/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r128__scale18__bias0.5__seed42__20260525-105109",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7942990690917224,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale18__bias0.5__seed42__20260525-105109/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r64__scale14__bias0.5__seed42__20260525-093227",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7932606788398154,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale14__bias0.5__seed42__20260525-093227/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r128__scale10__bias0.5__seed43__20260525-103627",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7932552613411689,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale10__bias0.5__seed43__20260525-103627/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r64__scale18__bias0.5__seed43__20260525-102905",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7931070226260197,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale18__bias0.5__seed43__20260525-102905/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r64__scale10__bias0.5__seed42__20260525-102149",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7923153825939966,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale10__bias0.5__seed42__20260525-102149/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r128__scale14__bias0.5__seed44__20260525-104400",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7921558887004297,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale14__bias0.5__seed44__20260525-104400/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r256__scale10__bias0.5__seed42__20260525-105826",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7920139158107228,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale10__bias0.5__seed42__20260525-105826/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r128__scale10__bias0.5__seed44__20260525-103627",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7917485359476167,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale10__bias0.5__seed44__20260525-103627/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r128__scale18__bias0.5__seed44__20260525-105120",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7915279224804276,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale18__bias0.5__seed44__20260525-105120/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r128__scale10__bias0.5__seed42__20260525-103619",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7911845788044076,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale10__bias0.5__seed42__20260525-103619/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r128__scale18__bias0.5__seed43__20260525-105116",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7894416175002595,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale18__bias0.5__seed43__20260525-105116/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r64__scale18__bias0.5__seed44__20260525-102907",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7892958123726768,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale18__bias0.5__seed44__20260525-102907/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r64__scale14__bias0.5__seed44__20260525-094242",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7885255781842434,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale14__bias0.5__seed44__20260525-094242/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r256__scale14__bias0.5__seed44__20260525-110554",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7867519241039096,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale14__bias0.5__seed44__20260525-110554/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-4b__afflora__r64__scale18__bias0.5__seed42__20260525-102901",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7863689055673679,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale18__bias0.5__seed42__20260525-102901/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r64__scale10__bias0.5__seed43__20260525-102149",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7847196167680731,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale10__bias0.5__seed43__20260525-102149/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r64__scale14__bias0.5__seed43__20260525-093524",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7838864021322837,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale14__bias0.5__seed43__20260525-093524/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-4b__afflora__r64__scale10__bias0.5__seed44__20260525-102149",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7794977913858785,
+      "trainable": 330240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r64__scale10__bias0.5__seed44__20260525-102149/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r128__scale14__bias0.5__seed43__20260525-104356",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7743678370354492,
+      "trainable": 657920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r128__scale14__bias0.5__seed43__20260525-104356/adapter"
+    },
+    {
+      "name": "qwen3-4b__frozen-base__eval-bs8__corpus-bs16__seed42",
+      "directory_name": "qwen3-4b__frozen-base__eval-bs8__corpus-bs16__seed42__20260522-151419",
+      "model": "qwen3-4b",
+      "variant": "frozen_base",
+      "seed": 42,
+      "ndcg@10": 0.7773042769915084,
+      "trainable": 0,
+      "adapter": null
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r4__seed42",
+      "directory_name": "qwen3-4b__hidden-lora__r4__seed42__20260522-160124",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7816277756442354,
+      "trainable": 2949120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r4__seed42__20260522-160124/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r64__seed42",
+      "directory_name": "qwen3-4b__hidden-lora__r64__seed42__20260522-163059",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7796719612776654,
+      "trainable": 47185920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r64__seed42__20260522-163059/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r32__seed42",
+      "directory_name": "qwen3-4b__hidden-lora__r32__seed42__20260522-161621",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7766976339499752,
+      "trainable": 23592960,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r32__seed42__20260522-161621/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r64__seed44",
+      "directory_name": "qwen3-4b__hidden-lora__r64__seed44__20260522-163314",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7759010095209203,
+      "trainable": 47185920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r64__seed44__20260522-163314/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r8__seed42",
+      "directory_name": "qwen3-4b__hidden-lora__r8__seed42__20260522-151419",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7695306094637424,
+      "trainable": 5898240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r8__seed42__20260522-151419/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r32__seed43",
+      "directory_name": "qwen3-4b__hidden-lora__r32__seed43__20260522-161644",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7693474027367493,
+      "trainable": 23592960,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r32__seed43__20260522-161644/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r16__seed43",
+      "directory_name": "qwen3-4b__hidden-lora__r16__seed43__20260522-160924",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.768387628078662,
+      "trainable": 11796480,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r16__seed43__20260522-160924/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r8__seed43",
+      "directory_name": "qwen3-4b__hidden-lora__r8__seed43__20260522-151419",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7673116661761467,
+      "trainable": 5898240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r8__seed43__20260522-151419/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r16__seed42",
+      "directory_name": "qwen3-4b__hidden-lora__r16__seed42__20260522-160906",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7587108855559511,
+      "trainable": 11796480,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r16__seed42__20260522-160906/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r8__seed44",
+      "directory_name": "qwen3-4b__hidden-lora__r8__seed44__20260522-151419",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7545795681353441,
+      "trainable": 5898240,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r8__seed44__20260522-151419/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r32__seed44",
+      "directory_name": "qwen3-4b__hidden-lora__r32__seed44__20260522-161654",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7499812499390731,
+      "trainable": 23592960,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r32__seed44__20260522-161654/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r64__seed43",
+      "directory_name": "qwen3-4b__hidden-lora__r64__seed43__20260522-163140",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7464434522254618,
+      "trainable": 47185920,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r64__seed43__20260522-163140/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r4__seed43",
+      "directory_name": "qwen3-4b__hidden-lora__r4__seed43__20260522-160124",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7448656160109407,
+      "trainable": 2949120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r4__seed43__20260522-160124/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r4__seed44",
+      "directory_name": "qwen3-4b__hidden-lora__r4__seed44__20260522-160124",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.734859678029962,
+      "trainable": 2949120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r4__seed44__20260522-160124/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r16__seed44",
+      "directory_name": "qwen3-4b__hidden-lora__r16__seed44__20260522-160933",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7303038467185025,
+      "trainable": 11796480,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r16__seed44__20260522-160933/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed42__20260525-120731",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.8032872890393533,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale10__bias0.5__seed42__20260525-120731/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r256__scale14__bias0.5__seed42__20260525-122853",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.8013234383023441,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale14__bias0.5__seed42__20260525-122853/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r256__scale18__bias0.5__seed44__20260525-123338",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.799963067663619,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale18__bias0.5__seed44__20260525-123338/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r128__scale14__bias0.5__seed42__20260525-120739",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.799012227389117,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale14__bias0.5__seed42__20260525-120739/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r128__scale18__bias0.5__seed42__20260525-121814",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.798582853399302,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale18__bias0.5__seed42__20260525-121814/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r256__scale10__bias0.5__seed42__20260525-121818",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7970942712255392,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale10__bias0.5__seed42__20260525-121818/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r128__scale18__bias0.5__seed43__20260525-121814",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.796217464631082,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale18__bias0.5__seed43__20260525-121814/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r256__scale10__bias0.5__seed43__20260525-121825",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7940943593851587,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale10__bias0.5__seed43__20260525-121825/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r256__scale14__bias0.5__seed43__20260525-122855",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7934952482053288,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale14__bias0.5__seed43__20260525-122855/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r64__scale10__bias0.5__seed43__20260525-115646",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7927921102422776,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale10__bias0.5__seed43__20260525-115646/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r128__scale18__bias0.5__seed44__20260525-121815",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7905825128395062,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale18__bias0.5__seed44__20260525-121815/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r64__scale18__bias0.5__seed43__20260525-115646",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7901660565515652,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale18__bias0.5__seed43__20260525-115646/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r64__scale10__bias0.5__seed44__20260525-115646",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7898959759114451,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale10__bias0.5__seed44__20260525-115646/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r64__scale14__bias0.5__seed44__20260525-095001",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7896147259571914,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale14__bias0.5__seed44__20260525-095001/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed43__20260525-120731",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7891482475258241,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale10__bias0.5__seed43__20260525-120731/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r64__scale18__bias0.5__seed44__20260525-115646",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7891449075303482,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale18__bias0.5__seed44__20260525-115646/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale14__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r64__scale14__bias0.5__seed42__20260525-093515",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7889276790465041,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale14__bias0.5__seed42__20260525-093515/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r256__scale14__bias0.5__seed44__20260525-122906",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7879257083793124,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale14__bias0.5__seed44__20260525-122906/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r64__scale14__bias0.5__seed43__20260525-093952",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.7872240786279006,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale14__bias0.5__seed43__20260525-093952/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed44__20260525-120732",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7869767125958561,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale10__bias0.5__seed44__20260525-120732/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r64__scale18__bias0.5__seed42__20260525-115646",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7854428582696787,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale18__bias0.5__seed42__20260525-115646/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r64__scale10__bias0.5__seed42__20260525-115646",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7836972541740104,
+      "trainable": 528384,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r64__scale10__bias0.5__seed42__20260525-115646/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale10__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r256__scale10__bias0.5__seed44__20260525-121825",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7808955591187315,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale10__bias0.5__seed44__20260525-121825/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale14__bias0.5__seed44",
+      "directory_name": "qwen3-8b__afflora__r128__scale14__bias0.5__seed44__20260525-120741",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7779623165651968,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale14__bias0.5__seed44__20260525-120741/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale18__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r256__scale18__bias0.5__seed42__20260525-122908",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.7761462566824252,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale18__bias0.5__seed42__20260525-122908/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r256__scale18__bias0.5__seed43__20260525-122913",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.731161309306362,
+      "trainable": 2101248,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r256__scale18__bias0.5__seed43__20260525-122913/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale14__bias0.5__seed43",
+      "directory_name": "qwen3-8b__afflora__r128__scale14__bias0.5__seed43__20260525-120740",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.6758813831772333,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale14__bias0.5__seed43__20260525-120740/adapter"
+    },
+    {
+      "name": "qwen3-8b__frozen-base__eval-bs4__corpus-bs8__seed42",
+      "directory_name": "qwen3-8b__frozen-base__eval-bs4__corpus-bs8__seed42__20260522-152121",
+      "model": "qwen3-8b",
+      "variant": "frozen_base",
+      "seed": 42,
+      "ndcg@10": 0.7830186107889626,
+      "trainable": 0,
+      "adapter": null
+    },
+    {
+      "name": "qwen3-8b__frozen-base__eval-bs16__corpus-bs32__seed42",
+      "directory_name": "qwen3-8b__frozen-base__eval-bs16__corpus-bs32__seed42__20260522-153349",
+      "model": "qwen3-8b",
+      "variant": "frozen_base",
+      "seed": 42,
+      "ndcg@10": 0.777613412492953,
+      "trainable": 0,
+      "adapter": null
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r32__seed42",
+      "directory_name": "qwen3-8b__hidden-lora__r32__seed42__20260522-175608",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.8133125145283837,
+      "trainable": 30670848,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r32__seed42__20260522-175608/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r16__seed44",
+      "directory_name": "qwen3-8b__hidden-lora__r16__seed44__20260522-174349",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7954118216372906,
+      "trainable": 15335424,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r16__seed44__20260522-174349/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r64__seed42",
+      "directory_name": "qwen3-8b__hidden-lora__r64__seed42__20260522-180839",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7949537012910389,
+      "trainable": 61341696,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r64__seed42__20260522-180839/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r16__seed43",
+      "directory_name": "qwen3-8b__hidden-lora__r16__seed43__20260522-174344",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.793574069990265,
+      "trainable": 15335424,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r16__seed43__20260522-174344/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r32__seed44",
+      "directory_name": "qwen3-8b__hidden-lora__r32__seed44__20260522-175622",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7933427380146952,
+      "trainable": 30670848,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r32__seed44__20260522-175622/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r4__seed44",
+      "directory_name": "qwen3-8b__hidden-lora__r4__seed44__20260522-173116",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7926650756948289,
+      "trainable": 3833856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r4__seed44__20260522-173116/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r16__seed42",
+      "directory_name": "qwen3-8b__hidden-lora__r16__seed42__20260522-174334",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7911980220406626,
+      "trainable": 15335424,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r16__seed42__20260522-174334/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r32__seed43",
+      "directory_name": "qwen3-8b__hidden-lora__r32__seed43__20260522-175612",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7908168034793276,
+      "trainable": 30670848,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r32__seed43__20260522-175612/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r64__seed43",
+      "directory_name": "qwen3-8b__hidden-lora__r64__seed43__20260522-180845",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7902388522754429,
+      "trainable": 61341696,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r64__seed43__20260522-180845/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r8__seed44",
+      "directory_name": "qwen3-8b__hidden-lora__r8__seed44__20260522-153349",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7882941232205664,
+      "trainable": 7667712,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r8__seed44__20260522-153349/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r4__seed43",
+      "directory_name": "qwen3-8b__hidden-lora__r4__seed43__20260522-173116",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7873156436938857,
+      "trainable": 3833856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r4__seed43__20260522-173116/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r8__seed42",
+      "directory_name": "qwen3-8b__hidden-lora__r8__seed42__20260522-153349",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7838463548293936,
+      "trainable": 7667712,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r8__seed42__20260522-153349/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r4__seed42",
+      "directory_name": "qwen3-8b__hidden-lora__r4__seed42__20260522-173116",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.780443117203001,
+      "trainable": 3833856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r4__seed42__20260522-173116/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r64__seed44",
+      "directory_name": "qwen3-8b__hidden-lora__r64__seed44__20260522-180856",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 44,
+      "ndcg@10": 0.7742632924570882,
+      "trainable": 61341696,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r64__seed44__20260522-180856/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r8__seed43",
+      "directory_name": "qwen3-8b__hidden-lora__r8__seed43__20260522-153349",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 43,
+      "ndcg@10": 0.7741351797941075,
+      "trainable": 7667712,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r8__seed43__20260522-153349/adapter"
+    }
+  ],
+  "seed_groups": [
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale18__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7551032723037505,
+      "std_ndcg@10": 0.002542688409641317,
+      "min_ndcg@10": 0.7530896727502013,
+      "max_ndcg@10": 0.7579605657922097
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale14__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7501740364552831,
+      "std_ndcg@10": 0.004174595201994991,
+      "min_ndcg@10": 0.7468675737649768,
+      "max_ndcg@10": 0.7548649846171802
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale10__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7421321782848818,
+      "std_ndcg@10": 0.010393894196700667,
+      "min_ndcg@10": 0.7335482204770004,
+      "max_ndcg@10": 0.7536884388351102
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7327309462131167,
+      "std_ndcg@10": 0.006147479423688012,
+      "min_ndcg@10": 0.7259108854760997,
+      "max_ndcg@10": 0.7378458466418399
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale14__bias1",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7308426841305392,
+      "std_ndcg@10": 0.0060498750059529635,
+      "min_ndcg@10": 0.724816078979689,
+      "max_ndcg@10": 0.736915563532008
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale18__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7259168247565977,
+      "std_ndcg@10": 0.009237650184906703,
+      "min_ndcg@10": 0.7173398058650838,
+      "max_ndcg@10": 0.735697168243881
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale14__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7211585405365178,
+      "std_ndcg@10": 0.007188236464368033,
+      "min_ndcg@10": 0.7154252642117853,
+      "max_ndcg@10": 0.7292230533035534
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias1",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7208952334263977,
+      "std_ndcg@10": 0.0032015817020875008,
+      "min_ndcg@10": 0.7172480568215375,
+      "max_ndcg@10": 0.7232419875771603
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale10__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 4,
+      "mean_ndcg@10": 0.7203768599580593,
+      "std_ndcg@10": 0.0026378411524551875,
+      "min_ndcg@10": 0.7182150514351412,
+      "max_ndcg@10": 0.7235829274234127
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7177380087834301,
+      "std_ndcg@10": 0.0066254459680731865,
+      "min_ndcg@10": 0.7119242656119208,
+      "max_ndcg@10": 0.7249514830937989
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale14__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7168931312204226,
+      "std_ndcg@10": 0.008597791631638532,
+      "min_ndcg@10": 0.7118986682797485,
+      "max_ndcg@10": 0.7268209431453236
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale18__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7164125533185234,
+      "std_ndcg@10": 0.004982354163457968,
+      "min_ndcg@10": 0.7107117681607604,
+      "max_ndcg@10": 0.7199334974978797
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r32__scale10__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7159229162666959,
+      "std_ndcg@10": 0.009209448766508005,
+      "min_ndcg@10": 0.7087728503506848,
+      "max_ndcg@10": 0.7263149401026812
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r64__scale5__bias1",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7123990714510373,
+      "std_ndcg@10": 0.0015959681356395787,
+      "min_ndcg@10": 0.7105578237124918,
+      "max_ndcg@10": 0.713386548622042
+    },
+    {
+      "name": "qwen3-0.6b__afflora__r16__scale10__bias0.5",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7116175159642596,
+      "std_ndcg@10": 0.009086029250861848,
+      "min_ndcg@10": 0.7048518347573478,
+      "max_ndcg@10": 0.7219447856948898
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias1__hidden-r8",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7339416538102697,
+      "std_ndcg@10": 0.016859225598427417,
+      "min_ndcg@10": 0.7144890381657256,
+      "max_ndcg@10": 0.7443239313101181
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias0.5__hidden-r8",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7326947167608566,
+      "std_ndcg@10": 0.013014089861233924,
+      "min_ndcg@10": 0.7187047171156283,
+      "max_ndcg@10": 0.7444411866045438
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale14__bias0.5__hidden-r8",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7317328889706163,
+      "std_ndcg@10": 0.016372597808524264,
+      "min_ndcg@10": 0.7135871738183505,
+      "max_ndcg@10": 0.7454004962906762
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7314153327581591,
+      "std_ndcg@10": 0.017706520518691274,
+      "min_ndcg@10": 0.7118169806246656,
+      "max_ndcg@10": 0.7462592401475363
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r8",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.751958379222428,
+      "std_ndcg@10": 0.008806954248935123,
+      "min_ndcg@10": 0.7464014829103631,
+      "max_ndcg@10": 0.7621126744942538
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r4",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7263511510043326,
+      "std_ndcg@10": 0.00602183646507371,
+      "min_ndcg@10": 0.7196485389467016,
+      "max_ndcg@10": 0.7313051916074822
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r2",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7086822565324021,
+      "std_ndcg@10": 0.006806760773887596,
+      "min_ndcg@10": 0.7018519776758047,
+      "max_ndcg@10": 0.7154652528888932
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r1",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 4,
+      "mean_ndcg@10": 0.7010189265678693,
+      "std_ndcg@10": 0.0016471449590109676,
+      "min_ndcg@10": 0.6987158536421121,
+      "max_ndcg@10": 0.7026300495582353
+    },
+    {
+      "name": "qwen3-0.6b__frozen-base__eval-bs16__corpus-bs32",
+      "model": "qwen3-0.6b",
+      "variant": "frozen_base",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.6924510450797489,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.6924510450797489,
+      "max_ndcg@10": 0.6924510450797489
+    },
+    {
+      "name": "qwen3-0.6b__full-finetune",
+      "model": "qwen3-0.6b",
+      "variant": "full_finetune",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.7734059162455589,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.7734059162455589,
+      "max_ndcg@10": 0.7734059162455589
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": 5,
+      "mean_ndcg@10": 0.7524774543232686,
+      "std_ndcg@10": 0.017627340068534756,
+      "min_ndcg@10": 0.7261429233102882,
+      "max_ndcg@10": 0.7704268762432688
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r4",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.727329174675686,
+      "std_ndcg@10": 0.011307718318114912,
+      "min_ndcg@10": 0.7173641727655701,
+      "max_ndcg@10": 0.7396184222570046
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r8",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7272779305913557,
+      "std_ndcg@10": 0.012194683252164327,
+      "min_ndcg@10": 0.7146885114109238,
+      "max_ndcg@10": 0.7390352579739078
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-9__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7193122135280368,
+      "std_ndcg@10": 0.0069946282063290234,
+      "min_ndcg@10": 0.7128317643615475,
+      "max_ndcg@10": 0.7267270827303101
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-6__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7192180960125879,
+      "std_ndcg@10": 0.002199758273009552,
+      "min_ndcg@10": 0.7173862212494051,
+      "max_ndcg@10": 0.7216578813520427
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-21__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7171073743602754,
+      "std_ndcg@10": 0.0031203929557500534,
+      "min_ndcg@10": 0.7135045442377718,
+      "max_ndcg@10": 0.7189483309134056
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-9__r3",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.7160154077296003,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.7160154077296003,
+      "max_ndcg@10": 0.7160154077296003
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-12__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7143834183759651,
+      "std_ndcg@10": 0.002626582349984326,
+      "min_ndcg@10": 0.7117256242849362,
+      "max_ndcg@10": 0.7169776346572925
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-3__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7060018433801938,
+      "std_ndcg@10": 0.001383620646356859,
+      "min_ndcg@10": 0.7044751369139616,
+      "max_ndcg@10": 0.7071729730440885
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-0__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7041534418907534,
+      "std_ndcg@10": 0.002494410991028703,
+      "min_ndcg@10": 0.701587282563072,
+      "max_ndcg@10": 0.7065693083486909
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-18__r3",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.7010560948775948,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.7010560948775948,
+      "max_ndcg@10": 0.7010560948775948
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-18__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7009115030240249,
+      "std_ndcg@10": 0.0050573597402624034,
+      "min_ndcg@10": 0.6956591979636345,
+      "max_ndcg@10": 0.7057482790424865
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r13",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7002332094047303,
+      "std_ndcg@10": 0.0019365776344637158,
+      "min_ndcg@10": 0.6990547032621179,
+      "max_ndcg@10": 0.7024682678679871
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-0__r3",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.7001556562193334,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.7001556562193334,
+      "max_ndcg@10": 0.7001556562193334
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__layers-27__r3",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42
+      ],
+      "runs": 2,
+      "mean_ndcg@10": 0.697425773284008,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.697425773284008,
+      "max_ndcg@10": 0.697425773284008
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale18__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.8021098024486568,
+      "std_ndcg@10": 0.007003953368283087,
+      "min_ndcg@10": 0.7955657303474597,
+      "max_ndcg@10": 0.8094972610821543
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale10__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7994708974414616,
+      "std_ndcg@10": 0.00645810674379463,
+      "min_ndcg@10": 0.7920139158107228,
+      "max_ndcg@10": 0.8032464141365472
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale14__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7972775251292046,
+      "std_ndcg@10": 0.009317192656029628,
+      "min_ndcg@10": 0.7867519241039096,
+      "max_ndcg@10": 0.8044687631652901
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale10__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7920627920310644,
+      "std_ndcg@10": 0.0010705135246693006,
+      "min_ndcg@10": 0.7911845788044076,
+      "max_ndcg@10": 0.7932552613411689
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale18__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7917562030241365,
+      "std_ndcg@10": 0.0024367587069359944,
+      "min_ndcg@10": 0.7894416175002595,
+      "max_ndcg@10": 0.7942990690917224
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale18__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7895905801886881,
+      "std_ndcg@10": 0.0033787159429346327,
+      "min_ndcg@10": 0.7863689055673679,
+      "max_ndcg@10": 0.7931070226260197
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale14__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7885575530521142,
+      "std_ndcg@10": 0.004687220150736968,
+      "min_ndcg@10": 0.7838864021322837,
+      "max_ndcg@10": 0.7932606788398154
+    },
+    {
+      "name": "qwen3-4b__afflora__r128__scale14__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.788293078740702,
+      "std_ndcg@10": 0.012451630213912412,
+      "min_ndcg@10": 0.7743678370354492,
+      "max_ndcg@10": 0.798355510486227
+    },
+    {
+      "name": "qwen3-4b__afflora__r64__scale10__bias0.5",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7855109302493161,
+      "std_ndcg@10": 0.006445331167892322,
+      "min_ndcg@10": 0.7794977913858785,
+      "max_ndcg@10": 0.7923153825939966
+    },
+    {
+      "name": "qwen3-4b__frozen-base__eval-bs8__corpus-bs16",
+      "model": "qwen3-4b",
+      "variant": "frozen_base",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.7773042769915084,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.7773042769915084,
+      "max_ndcg@10": 0.7773042769915084
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r64",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7673388076746825,
+      "std_ndcg@10": 0.018193870638208955,
+      "min_ndcg@10": 0.7464434522254618,
+      "max_ndcg@10": 0.7796719612776654
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r32",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7653420955419326,
+      "std_ndcg@10": 0.013801201322643394,
+      "min_ndcg@10": 0.7499812499390731,
+      "max_ndcg@10": 0.7766976339499752
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r8",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.763807281258411,
+      "std_ndcg@10": 0.008068081831489323,
+      "min_ndcg@10": 0.7545795681353441,
+      "max_ndcg@10": 0.7695306094637424
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r4",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7537843565617127,
+      "std_ndcg@10": 0.024626645901818196,
+      "min_ndcg@10": 0.734859678029962,
+      "max_ndcg@10": 0.7816277756442354
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r16",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7524674534510385,
+      "std_ndcg@10": 0.01979466933314621,
+      "min_ndcg@10": 0.7303038467185025,
+      "max_ndcg@10": 0.768387628078662
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale18__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7951276102899634,
+      "std_ndcg@10": 0.004110012059814399,
+      "min_ndcg@10": 0.7905825128395062,
+      "max_ndcg@10": 0.798582853399302
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale14__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7942481316289951,
+      "std_ndcg@10": 0.006730521291835292,
+      "min_ndcg@10": 0.7879257083793124,
+      "max_ndcg@10": 0.8013234383023441
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale10__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7931374163870112,
+      "std_ndcg@10": 0.008856851987703633,
+      "min_ndcg@10": 0.7869767125958561,
+      "max_ndcg@10": 0.8032872890393533
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale10__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7906947299098098,
+      "std_ndcg@10": 0.008617869742984929,
+      "min_ndcg@10": 0.7808955591187315,
+      "max_ndcg@10": 0.7970942712255392
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale10__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7887951134425777,
+      "std_ndcg@10": 0.004646291570397287,
+      "min_ndcg@10": 0.7836972541740104,
+      "max_ndcg@10": 0.7927921102422776
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale14__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7885888278771986,
+      "std_ndcg@10": 0.0012308183251260446,
+      "min_ndcg@10": 0.7872240786279006,
+      "max_ndcg@10": 0.7896147259571914
+    },
+    {
+      "name": "qwen3-8b__afflora__r64__scale18__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7882512741171974,
+      "std_ndcg@10": 0.002485173235476457,
+      "min_ndcg@10": 0.7854428582696787,
+      "max_ndcg@10": 0.7901660565515652
+    },
+    {
+      "name": "qwen3-8b__afflora__r256__scale18__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7690902112174688,
+      "std_ndcg@10": 0.034939394978523095,
+      "min_ndcg@10": 0.731161309306362,
+      "max_ndcg@10": 0.799963067663619
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale14__bias0.5",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7509519757105158,
+      "std_ndcg@10": 0.06585947224126028,
+      "min_ndcg@10": 0.6758813831772333,
+      "max_ndcg@10": 0.799012227389117
+    },
+    {
+      "name": "qwen3-8b__frozen-base__eval-bs4__corpus-bs8",
+      "model": "qwen3-8b",
+      "variant": "frozen_base",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.7830186107889626,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.7830186107889626,
+      "max_ndcg@10": 0.7830186107889626
+    },
+    {
+      "name": "qwen3-8b__frozen-base__eval-bs16__corpus-bs32",
+      "model": "qwen3-8b",
+      "variant": "frozen_base",
+      "seeds": [
+        42
+      ],
+      "runs": 1,
+      "mean_ndcg@10": 0.777613412492953,
+      "std_ndcg@10": 0.0,
+      "min_ndcg@10": 0.777613412492953,
+      "max_ndcg@10": 0.777613412492953
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r32",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7991573520074688,
+      "std_ndcg@10": 0.0123236178054326,
+      "min_ndcg@10": 0.7908168034793276,
+      "max_ndcg@10": 0.8133125145283837
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r16",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7933946378894061,
+      "std_ndcg@10": 0.0021126224625449895,
+      "min_ndcg@10": 0.7911980220406626,
+      "max_ndcg@10": 0.7954118216372906
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r4",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7868079455305719,
+      "std_ndcg@10": 0.006126776102712217,
+      "min_ndcg@10": 0.780443117203001,
+      "max_ndcg@10": 0.7926650756948289
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r64",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7864852820078567,
+      "std_ndcg@10": 0.010843902514514154,
+      "min_ndcg@10": 0.7742632924570882,
+      "max_ndcg@10": 0.7949537012910389
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r8",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "runs": 3,
+      "mean_ndcg@10": 0.7820918859480225,
+      "std_ndcg@10": 0.007240686468159646,
+      "min_ndcg@10": 0.7741351797941075,
+      "max_ndcg@10": 0.7882941232205664
+    }
+  ],
+  "best": [
+    {
+      "name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed44",
+      "directory_name": "qwen3-0.6b__afflora__r128__scale18__bias0.5__seed44__20260525-093222",
+      "model": "qwen3-0.6b",
+      "variant": "afflora",
+      "seed": 44,
+      "ndcg@10": 0.7579605657922097,
+      "trainable": 263168,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora__r128__scale18__bias0.5__seed44__20260525-093222/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed42",
+      "directory_name": "qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed42__20260525-085127",
+      "model": "qwen3-0.6b",
+      "variant": "afflora_hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7462592401475363,
+      "trainable": 2425856,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__afflora-hidden-lora__aff-r64__scale10__bias1__hidden-r8__seed42__20260525-085127/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__emb-lora__r8__seed42",
+      "directory_name": "qwen3-0.6b__emb-lora__r8__seed42__20260525-100826",
+      "model": "qwen3-0.6b",
+      "variant": "emb_lora",
+      "seed": 42,
+      "ndcg@10": 0.7621126744942538,
+      "trainable": 1221544,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__emb-lora__r8__seed42__20260525-100826/adapter"
+    },
+    {
+      "name": "qwen3-0.6b__hidden-lora__r16__seed45",
+      "directory_name": "qwen3-0.6b__hidden-lora__r16__seed45__20260522-123157",
+      "model": "qwen3-0.6b",
+      "variant": "hidden_lora",
+      "seed": 45,
+      "ndcg@10": 0.7704268762432688,
+      "trainable": 4587520,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-0.6b__hidden-lora__r16__seed45__20260522-123157/adapter"
+    },
+    {
+      "name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed43",
+      "directory_name": "qwen3-4b__afflora__r256__scale18__bias0.5__seed43__20260525-111310",
+      "model": "qwen3-4b",
+      "variant": "afflora",
+      "seed": 43,
+      "ndcg@10": 0.8094972610821543,
+      "trainable": 1313280,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__afflora__r256__scale18__bias0.5__seed43__20260525-111310/adapter"
+    },
+    {
+      "name": "qwen3-4b__hidden-lora__r4__seed42",
+      "directory_name": "qwen3-4b__hidden-lora__r4__seed42__20260522-160124",
+      "model": "qwen3-4b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.7816277756442354,
+      "trainable": 2949120,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-4b__hidden-lora__r4__seed42__20260522-160124/adapter"
+    },
+    {
+      "name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed42",
+      "directory_name": "qwen3-8b__afflora__r128__scale10__bias0.5__seed42__20260525-120731",
+      "model": "qwen3-8b",
+      "variant": "afflora",
+      "seed": 42,
+      "ndcg@10": 0.8032872890393533,
+      "trainable": 1052672,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__afflora__r128__scale10__bias0.5__seed42__20260525-120731/adapter"
+    },
+    {
+      "name": "qwen3-8b__hidden-lora__r32__seed42",
+      "directory_name": "qwen3-8b__hidden-lora__r32__seed42__20260522-175608",
+      "model": "qwen3-8b",
+      "variant": "hidden_lora",
+      "seed": 42,
+      "ndcg@10": 0.8133125145283837,
+      "trainable": 30670848,
+      "adapter": "/commondocument/wz/cross_encoder_workspace/im_exp/afflora_text_embedding/outputs/retrieval/qwen3-8b__hidden-lora__r32__seed42__20260522-175608/adapter"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
+EXP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOG_DIR="$EXP_ROOT/logs/scheduler"
 mkdir -p "$LOG_DIR"
 

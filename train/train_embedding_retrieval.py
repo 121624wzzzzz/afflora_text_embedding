@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 from typing import Any
 
+import numpy as np
 import torch
 import torch.nn.functional as F
 from datasets import load_dataset
@@ -37,6 +38,7 @@ from common import (  # noqa: E402
     get_rng_state,
     set_rng_state,
     print_event,
+    experiment_name,
 )
 
 
@@ -228,7 +230,7 @@ def enable_affine_trainable(model: torch.nn.Module) -> None:
 
 def build_model(cfg: dict[str, Any], variant: str, device: torch.device) -> torch.nn.Module:
     dtype = {"bf16": torch.bfloat16, "bfloat16": torch.bfloat16, "fp16": torch.float16, "float16": torch.float16, "fp32": torch.float32, "float32": torch.float32}[cfg["model"].get("torch_dtype", "bfloat16")]
-    model = AutoModel.from_pretrained(cfg["model"]["path"], trust_remote_code=bool(cfg["model"].get("trust_remote_code", False)), torch_dtype=dtype)
+    model = AutoModel.from_pretrained(cfg["model"]["path"], trust_remote_code=bool(cfg["model"].get("trust_remote_code", False)), dtype=dtype)
     if variant in {"hidden_lora", "emb_lora"}:
         model = get_peft_model(model, build_lora_config(cfg, variant))
     elif variant == "afflora":
@@ -270,11 +272,14 @@ def train(
     params = [p for p in model.parameters() if p.requires_grad]
     optimizer = torch.optim.AdamW(params, lr=float(train_cfg["learning_rate"]), weight_decay=float(train_cfg.get("weight_decay", 0.0)))
     total_steps = min(int(train_cfg["max_steps"]), len(loader) * int(train_cfg["epochs"]))
-    scheduler = get_cosine_schedule_with_warmup(optimizer, int(total_steps * float(train_cfg.get("warmup_ratio", 0.03))), total_steps)
-    scaler = torch.cuda.amp.GradScaler(enabled=False)
     accumulation = int(train_cfg.get("gradient_accumulation_steps", 1))
+    total_updates = math.ceil(total_steps / accumulation)
+    warmup_updates = int(total_updates * float(train_cfg.get("warmup_ratio", 0.03)))
+    scheduler = get_cosine_schedule_with_warmup(optimizer, warmup_updates, total_updates)
+    scaler = torch.amp.GradScaler("cuda", enabled=False)
     temperature = float(train_cfg.get("temperature", 0.05))
     global_step = 0
+    update_step = 0
     key = f"ndcg@{int(cfg['eval'].get('k', 10))}"
     best: dict[str, Any] = {key: -1.0}
     model.train()
@@ -289,22 +294,25 @@ def train(
                 labels = torch.arange(logits.shape[0], device=device)
                 loss = F.cross_entropy(logits, labels) / accumulation
             scaler.scale(loss).backward()
-            if (global_step + 1) % accumulation == 0:
+            should_update = (global_step + 1) % accumulation == 0 or global_step + 1 >= total_steps
+            if should_update:
                 scaler.step(optimizer)
                 scaler.update()
                 scheduler.step()
                 optimizer.zero_grad(set_to_none=True)
+                update_step += 1
             global_step += 1
             if global_step % int(train_cfg["logging_steps"]) == 0:
-                print(json.dumps({"step": global_step, "loss": float(loss.item() * accumulation)}, ensure_ascii=False), flush=True)
+                print(json.dumps({"micro_step": global_step, "update_step": update_step, "loss": float(loss.item() * accumulation)}, ensure_ascii=False), flush=True)
             if global_step >= total_steps:
                 break
         metrics = evaluate_retrieval(model, tokenizer, data, cfg, device)
         print(json.dumps({"epoch": epoch + 1, "eval": metrics}, ensure_ascii=False), flush=True)
         if metrics[key] > best.get(key, -1.0):
-            best = {"epoch": epoch + 1, "step": global_step, **metrics}
+            best = {"epoch": epoch + 1, "micro_step": global_step, "update_step": update_step, **metrics}
         if global_step >= total_steps:
             break
+        model.train()
     return best
 
 
@@ -319,6 +327,8 @@ def save_outputs(model: torch.nn.Module, cfg: dict[str, Any], args: argparse.Nam
     if args.variant in {"afflora", "afflora_hidden_lora"}:
         aff_cfg = cfg["afflora"]
         save_embedding_affine(model, output_dir / "adapter", EmbeddingAffineConfig(hidden_size=int(model.config.hidden_size), rank=int(aff_cfg["rank"]), alpha=float(aff_cfg["alpha"]), dropout=float(aff_cfg.get("dropout", 0.0)), bias_scale=float(aff_cfg.get("bias_scale", 1.0)), use_bias=bool(aff_cfg.get("use_bias", True)), placement=str(aff_cfg.get("placement", "input"))))
+    if args.variant == "full_finetune":
+        model.save_pretrained(output_dir / "model", safe_serialization=True)
 
 
 def parse_args() -> argparse.Namespace:
@@ -377,8 +387,22 @@ def main() -> None:
     if args.torch_dtype is not None:
         cfg["model"]["torch_dtype"] = args.torch_dtype
 
-    run_id = time.strftime("%Y%m%d_%H%M%S")
-    output_dir = Path(args.output_dir or ROOT / "outputs/retrieval" / f"{run_id}_{args.variant}")
+    run_id = time.strftime("%Y%m%d-%H%M%S")
+    details = [f"seed{cfg['run']['seed']}"]
+    if args.variant == "afflora":
+        aff_rank = int(cfg["afflora"]["rank"])
+        aff_scale = float(cfg["afflora"]["alpha"]) / aff_rank
+        details = [
+            f"r{aff_rank}",
+            f"scale{aff_scale:g}",
+            f"bias{cfg['afflora'].get('bias_scale', 1):g}",
+            *details,
+        ]
+    elif args.variant in {"hidden_lora", "emb_lora"}:
+        section = "embedding_lora" if args.variant == "emb_lora" else "lora"
+        details = [f"r{cfg[section]['rank']}", *details]
+    default_name = experiment_name(cfg["model"]["path"], args.variant, run_id, details)
+    output_dir = Path(args.output_dir or ROOT / "outputs/retrieval" / default_name)
     print(json.dumps({"event": "start", "variant": args.variant, "output_dir": str(output_dir)}, ensure_ascii=False), flush=True)
     if args.dry_run:
         print(json.dumps({"event": "dry_run_ok", "config": cfg}, ensure_ascii=False), flush=True)

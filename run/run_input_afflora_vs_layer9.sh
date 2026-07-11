@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
+EXP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_0.6B.yaml}"
 GPU_LIST=(${GPU_LIST:-5 7})
@@ -24,7 +24,9 @@ PY
   local bias_tag="${bias/./p}"
   local alpha_tag="${alpha/./p}"
   local tag="input_aff_r64_s${s1_tag}_a${alpha_tag}_b${bias_tag}_seed${seed}"
-  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local model out_dir
+  model="$(config_model_slug "$CONFIG")"
+  out_dir="$(experiment_dir retrieval "$model" afflora "r64__scale${s1_tag}__alpha${alpha_tag}__bias${bias_tag}__seed${seed}")"
   log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \
@@ -42,7 +44,9 @@ run_layer_job() {
   local gpu="$1"
   local seed="$2"
   local tag="matched_layer9_lora_r13_seed${seed}"
-  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local model out_dir
+  model="$(config_model_slug "$CONFIG")"
+  out_dir="$(experiment_dir retrieval "$model" hidden-lora "layer9__r13__seed${seed}")"
   local targets="layers.9.self_attn.q_proj,layers.9.self_attn.k_proj,layers.9.self_attn.v_proj,layers.9.self_attn.o_proj"
   log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \

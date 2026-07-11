@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import random
+import re
 from pathlib import Path
 from typing import Any
 
@@ -16,8 +17,15 @@ from transformers import AutoTokenizer
 
 
 def load_config(path: str | Path) -> dict[str, Any]:
-    with Path(path).open("r", encoding="utf-8") as f:
-        return yaml.safe_load(f)
+    config_path = Path(path).resolve()
+    with config_path.open("r", encoding="utf-8") as f:
+        config = yaml.safe_load(f)
+    model_path = Path(config.get("model", {}).get("path", ""))
+    if model_path.name:
+        local_model = config_path.parent.parent / "models" / model_path.name
+        if local_model.exists():
+            config["model"]["path"] = str(local_model)
+    return config
 
 
 def set_seed(seed: int) -> None:
@@ -79,3 +87,20 @@ def set_rng_state(state: dict[str, Any]) -> None:
 
 def print_event(**kwargs: Any) -> None:
     print(json.dumps(kwargs, ensure_ascii=False), flush=True)
+
+
+def model_slug(model_path: str | Path) -> str:
+    name = Path(model_path).name.lower().replace("qwen3-embedding-", "qwen3-")
+    return re.sub(r"[^a-z0-9.-]+", "-", name).strip("-")
+
+
+def experiment_name(
+    model_path: str | Path,
+    variant: str,
+    timestamp: str,
+    details: list[str] | None = None,
+) -> str:
+    parts = [model_slug(model_path), variant.replace("_", "-")]
+    parts.extend(str(x).replace("_", "-") for x in details or [] if x)
+    parts.append(timestamp)
+    return "__".join(parts)

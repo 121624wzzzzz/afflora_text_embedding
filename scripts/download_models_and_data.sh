@@ -49,14 +49,15 @@ print('Downloaded $repo')
 
 download_dataset() {
   local dataset="$1"
-  echo "[download] Dataset: $dataset"
+  local config="${2:-}"
+  echo "[download] Dataset: $dataset ${config:+($config)}"
   export HF_HOME="${HF_HOME:-$DATA_DIR/hf_home}"
   export HF_DATASETS_CACHE="${HF_DATASETS_CACHE:-$DATA_DIR/hf_datasets_cache}"
   mkdir -p "$HF_HOME" "$HF_DATASETS_CACHE"
 
   python -c "
 from datasets import load_dataset
-ds = load_dataset('$dataset')
+ds = load_dataset('$dataset', '$config' or None)
 print(f'Downloaded $dataset: {list(ds.keys())}')
 "
   echo "[ok] Dataset $dataset ready"
@@ -72,9 +73,10 @@ done
 echo ""
 
 # Datasets
-for ds in "BeIR/scifact" "mteb/stsbenchmark-sts"; do
-  download_dataset "$ds"
-done
+download_dataset "BeIR/scifact" "corpus"
+download_dataset "BeIR/scifact" "queries"
+download_dataset "BeIR/scifact-qrels"
+download_dataset "mteb/stsbenchmark-sts"
 
 echo ""
 echo "============================================"

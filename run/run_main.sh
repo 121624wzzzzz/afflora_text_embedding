@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
+EXP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/sts.yaml}"
 LOG_DIR="$EXP_ROOT/logs/$(date +%Y%m%d_%H%M%S)"
@@ -13,7 +13,10 @@ env_banner "embedding AffLoRA run started"
 run_variant() {
   local variant="$1"
   local extra_args="${2:-}"
-  local out_dir="$EXP_ROOT/outputs/sts/$(date +%Y%m%d_%H%M%S)_${variant}"
+  local model seed out_dir
+  model="$(config_model_slug "$CONFIG")"
+  seed="$(config_seed "$CONFIG")"
+  out_dir="$(experiment_dir sts "$model" "${variant//_/-}" "seed${seed}")"
   log "start variant=$variant out=$out_dir"
   # shellcheck disable=SC2086
   "$PY" "$EXP_ROOT/train/train_embedding_afflora.py" \
@@ -27,6 +30,7 @@ run_variant() {
 
 run_variant frozen_base
 run_variant hidden_lora
+run_variant afflora
 "$PY" "$EXP_ROOT/train/summarize_results.py" 2>&1 | tee "$LOG_DIR/summary.log"
 
 log "embedding AffLoRA run finished"

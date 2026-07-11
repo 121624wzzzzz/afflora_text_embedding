@@ -63,6 +63,9 @@ def main() -> None:
         )
     lines.append("")
     (docs / "summary.md").write_text("\n".join(lines), encoding="utf-8")
+    from index_retrieval_models import main as index_retrieval_models
+
+    index_retrieval_models()
     print(json.dumps({"event": "summary_written", "rows": len(rows), "path": str(docs / "summary.md")}, ensure_ascii=False))
 
 

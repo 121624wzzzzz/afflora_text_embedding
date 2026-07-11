@@ -64,7 +64,7 @@ class EvalModel:
 
 def load_model_cfg(model_dir, adapter_dir, device, variant="afflora"):
     tokenizer = AutoTokenizer.from_pretrained(model_dir, padding_side="left", trust_remote_code=True)
-    model = AutoModel.from_pretrained(model_dir, trust_remote_code=True, torch_dtype=torch.float32)
+    model = AutoModel.from_pretrained(model_dir, trust_remote_code=True, dtype=torch.float32)
     if adapter_dir:
         adapter_path = Path(adapter_dir)
         if variant == "afflora":
@@ -210,21 +210,21 @@ MODEL_CFG = {
     "0.6B": {
         "model_dir": str(ROOT / "models/Qwen3-Embedding-0.6B"),
         "adapters": {
-            "afflora": str(ROOT / "outputs/retrieval/20260525_093222_input_aff_r128_s18_b0p5_seed44/adapter"),
-            "hidden_lora": str(ROOT / "outputs/retrieval/20260522_123157_hidden_lora_seed45/adapter"),
+            "afflora": str(ROOT / "outputs/retrieval/best/qwen3-0.6b__afflora/adapter"),
+            "hidden_lora": str(ROOT / "outputs/retrieval/best/qwen3-0.6b__hidden-lora/adapter"),
         },
     },
     "4B": {
         "model_dir": str(ROOT / "models/Qwen3-Embedding-4B"),
         "adapters": {
-            "afflora": str(ROOT / "outputs/retrieval/20260525_111310_qwen4b_input_aff_r256_s18_b0p5_seed43/adapter"),
-            "hidden_lora": str(ROOT / "outputs/retrieval/20260522_160124_qwen4b_hidden_r4_seed42/adapter"),
+            "afflora": str(ROOT / "outputs/retrieval/best/qwen3-4b__afflora/adapter"),
+            "hidden_lora": str(ROOT / "outputs/retrieval/best/qwen3-4b__hidden-lora/adapter"),
         },
     },
     "8B": {
         "model_dir": str(ROOT / "models/Qwen3-Embedding-8B"),
         "adapters": {
-            "afflora": str(ROOT / "outputs/retrieval/20260525_120731_qwen8b_input_aff_r128_s10_b0p5_seed42/adapter"),
+            "afflora": str(ROOT / "outputs/retrieval/best/qwen3-8b__afflora/adapter"),
         },
     },
 }

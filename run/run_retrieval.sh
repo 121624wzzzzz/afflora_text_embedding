@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
+EXP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="${CONFIG:-$EXP_ROOT/configs/retrieval_0.6B.yaml}"
 LOG_DIR="$EXP_ROOT/logs/retrieval_$(date +%Y%m%d_%H%M%S)"
@@ -13,7 +13,10 @@ env_banner "retrieval AffLoRA run started"
 run_variant() {
   local variant="$1"
   local extra_args="${2:-}"
-  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${variant}"
+  local model seed out_dir
+  model="$(config_model_slug "$CONFIG")"
+  seed="$(config_seed "$CONFIG")"
+  out_dir="$(experiment_dir retrieval "$model" "${variant//_/-}" "seed${seed}")"
   log "start variant=$variant out=$out_dir"
   # shellcheck disable=SC2086
   "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \

@@ -8,7 +8,7 @@ case "$MODEL" in
   *)  echo "Usage: $0 {4b|8b}" >&2; exit 1 ;;
 esac
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
+EXP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG="$EXP_ROOT/configs/retrieval_${MODEL^^}.yaml"
 GPU_LIST=(${GPU_LIST:-$DEFAULT_GPUS})
@@ -31,7 +31,7 @@ run_job() {
   s1_tag="$(tag_float "$s1")"
   bias_tag="$(tag_float "$BIAS")"
   tag="qwen${MODEL}_input_aff_r${rank}_s${s1_tag}_b${bias_tag}_seed${seed}"
-  out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  out_dir="$(experiment_dir retrieval "qwen3-${MODEL}" afflora "r${rank}__scale${s1_tag}__bias${bias_tag}__seed${seed}")"
   log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --config "$CONFIG" \

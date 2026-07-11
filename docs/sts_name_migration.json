@@ -1,0 +1,10 @@
+[
+  {
+    "old_name": "20260522_063003_frozen_base",
+    "new_name": "qwen3-0.6b__frozen-base__seed42__20260522-063003"
+  },
+  {
+    "old_name": "20260522_063029_hidden_lora",
+    "new_name": "qwen3-0.6b__hidden-lora__r16__seed42__20260522-063029"
+  }
+]

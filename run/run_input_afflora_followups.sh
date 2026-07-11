@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXP_ROOT="/home/wz/projects/mypro/im_exp/afflora_text_embedding"
+EXP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PY:-/home/wz/anaconda3/envs/torch24/bin/python}"
 CONFIG_0P6B="$EXP_ROOT/configs/retrieval_0.6B.yaml"
 CONFIG_4B="$EXP_ROOT/configs/retrieval_4B.yaml"
@@ -16,7 +16,16 @@ run_train() {
   local gpu="$1"
   local tag="$2"
   shift 2
-  local out_dir="$EXP_ROOT/outputs/retrieval/$(date +%Y%m%d_%H%M%S)_${tag}"
+  local config="" variant="" model="unknown-model"
+  local -a forwarded=("$@")
+  local i
+  for ((i=0; i<${#forwarded[@]}; i++)); do
+    [[ "${forwarded[$i]}" == "--config" ]] && config="${forwarded[$((i+1))]}"
+    [[ "${forwarded[$i]}" == "--variant" ]] && variant="${forwarded[$((i+1))]}"
+  done
+  [[ -n "$config" ]] && model="$(config_model_slug "$config")"
+  local out_dir
+  out_dir="$(experiment_dir retrieval "$model" "${variant//_/-}" "${tag//_/-}")"
   log_tee "START gpu=$gpu tag=$tag"
   CUDA_VISIBLE_DEVICES="$gpu" "$PY" "$EXP_ROOT/train/train_embedding_retrieval.py" \
     --output-dir "$out_dir" \
